@@ -467,6 +467,283 @@
       "note": "",
       "already_published": false,
       "text": "🎥 Straight from the airport ✈️\n\nTwo guys from India 🇮🇳 just landed. Sewing machine operators 🧵 First time working abroad 🌍\n\nWe asked them one simple question - what is your dream? 💭\n\n❤️ Help the family\n🏠 Build their own house\n💍 Save for the wedding\n\nReal people. Real contracts. Real start 💪\nYour story can be next 👇\n\n━━━━━━━━━━━━━━\n✅ Want to apply? Send your CV + vacancy code"
+    },
+    {
+      "id": "vid2",
+      "title": "Видео - интервью в аэропорту (повтор, не вышло 26.11)",
+      "publish_at": "2026-11-29T12:00:00+05:30",
+      "kind": "post",
+      "images": [],
+      "vacancy": null,
+      "note": "",
+      "already_published": false,
+      "text": "🎥 Straight from the airport ✈️\n\nTwo guys from India 🇮🇳 just landed. Sewing machine operators 🧵 First time working abroad 🌍\n\nWe asked them one simple question - what is your dream? 💭\n\n❤️ Help the family\n🏠 Build their own house\n💍 Save for the wedding\n\nReal people. Real contracts. Real start 💪\nYour story can be next 👇\n\n━━━━━━━━━━━━━━\n✅ Want to apply? Send your CV + vacancy code",
+      "video": "arrival_video_1.mp4"
+    },
+    {
+      "id": "o4",
+      "title": "Офис - день разбора CV",
+      "publish_at": "2026-11-29T17:00:00+05:30",
+      "kind": "post",
+      "images": [
+        "office_04.jpg"
+      ],
+      "vacancy": null,
+      "note": "",
+      "already_published": false,
+      "text": "📋 CV day at the Northgate office 💼\n\nThe team is going through new applications one by one 🔍\n\nWhat we look at first:\n✔️ Real work experience\n✔️ Passport valid 2+ years\n✔️ Clear contact details\n\n💡 A clear CV = a faster answer. Simple 📄\n\n━━━━━━━━━━━━━━\n✅ Want to apply? Send your CV + vacancy code"
+    },
+    {
+      "id": "a5",
+      "title": "Прилёт - 3 человека с документами",
+      "publish_at": "2026-11-29T20:00:00+05:30",
+      "kind": "post",
+      "images": [
+        "arrival_05.jpg"
+      ],
+      "vacancy": null,
+      "note": "",
+      "already_published": false,
+      "text": "✈️ Landed with documents in hand 📄🙌\n\nThree more workers started their new job abroad this week 🌍\n\nSame path for everyone:\n📄 CV ➡️ 🔍 Selection ➡️ 🛂 Visa ➡️ ✈️ Flight\n\nNo shortcuts, no \"fast visa\" stories - just the right documents and the right attitude ✅\n\n🔔 New vacancies are coming this week. Get your CV ready 📄\n\n━━━━━━━━━━━━━━\n✅ Want to apply? Send your CV + vacancy code"
+    },
+    {
+      "id": "v67",
+      "title": "Вакансия #67 · Польша",
+      "publish_at": "2026-11-30T12:00:00+05:30",
+      "kind": "post",
+      "images": [
+        "vac_67.jpg"
+      ],
+      "vacancy": "#67",
+      "note": "",
+      "already_published": false,
+      "text": "📦 VACANCY #67 | Warehouse Workers - Poland 🇵🇱\n\n📍 Location: Poznań region\n🏢 Employer: logistics warehouse (e-commerce)\n👥 Places: 30\n💰 Salary: €1,000-1,150 / month (net)\n🏠 Accommodation: provided, small monthly deduction\n⏰ Schedule: shifts, 5-6 days/week\n📄 Contract: 1 year+\n\n✅ Requirements:\n• Age: 20-50\n• Warehouse, packing or loading experience is a plus\n• Basic English\n• Ready for shift work 💪\n\n⚠️ 30 places - hundreds of applications expected. Selection is strict. We decide who goes.\n\n━━━━━━━━━━━━━━\n✅ Want to apply? Send your CV + vacancy code"
+    },
+    {
+      "id": "o5",
+      "title": "Офис - только официальные сборы",
+      "publish_at": "2026-11-30T15:30:00+05:30",
+      "kind": "post",
+      "images": [
+        "office_06.jpg"
+      ],
+      "vacancy": null,
+      "note": "",
+      "already_published": false,
+      "text": "💶 Let's talk about money - honestly 🤝\n\nWith Northgate you pay 0% commission.\nOnly official fees:\n🏛 Government work-permit fee\n🛂 Embassy visa fee\n\nNo hidden \"agent fees\", no \"pay first and we will see\" ❌\nEvery payment is backed by an official document 📄\n\n📍 Our office: Sofia, Bulgaria 🇧🇬🇪🇺\n\n━━━━━━━━━━━━━━\n✅ Want to apply? Send your CV + vacancy code"
+    },
+    {
+      "id": "a1",
+      "title": "Прилёт - с документами (1 чел)",
+      "publish_at": "2026-11-30T19:00:00+05:30",
+      "kind": "post",
+      "images": [
+        "arrival_01.jpg"
+      ],
+      "vacancy": null,
+      "note": "",
+      "already_published": false,
+      "text": "🛬 \"Is it real?\" - yes, it is 😄\n\nOne more of our candidates just landed, documents in hand 📄✈️\nA few months ago he sent us his CV. Today he starts work in Europe 🇪🇺\n\nHundreds apply. The prepared ones go ✅\n\n━━━━━━━━━━━━━━\n✅ Want to apply? Send your CV + vacancy code"
+    },
+    {
+      "id": "q4",
+      "title": "Опрос - когда готов выехать",
+      "publish_at": "2026-12-01T10:00:00+05:30",
+      "kind": "poll",
+      "images": [],
+      "vacancy": null,
+      "note": "",
+      "already_published": false,
+      "text": "",
+      "poll": {
+        "question": "✈️ When are you ready to start work abroad?",
+        "options": [
+          "🔥 Right now",
+          "📅 In 1-2 months",
+          "🗓 In 3-6 months",
+          "🤔 Just looking"
+        ]
+      }
+    },
+    {
+      "id": "d67",
+      "title": "Польша - как проходит процесс",
+      "publish_at": "2026-12-01T13:00:00+05:30",
+      "kind": "post",
+      "images": [],
+      "vacancy": null,
+      "note": "",
+      "already_published": false,
+      "text": "🇵🇱 How the legal way to work in Poland looks 📄\n\n1️⃣ The employer applies for your work permit (zezwolenie na pracę) in Poland 🏛\n2️⃣ The permit is issued - original document with stamp and number\n3️⃣ You apply for a national D-type work visa at the Polish consulate 🛂\n4️⃣ Visa sticker in your passport ➡️ flight ✈️\n\n⚠️ Be careful:\n❌ No work permit = no work visa\n❌ A Schengen tourist visa is NOT a work visa\n❌ Nobody can \"skip\" step 1\n\n📌 Save this post to check any offer you get.\n\n⚠️ Our selection is strict - we decide who goes, and every step is backed by real documents.\n\n━━━━━━━━━━━━━━\n✅ Want to apply? Send your CV + vacancy code"
+    },
+    {
+      "id": "v68",
+      "title": "Вакансия #68 · Греция",
+      "publish_at": "2026-12-01T16:00:00+05:30",
+      "kind": "post",
+      "images": [
+        "vac_68.jpg"
+      ],
+      "vacancy": "#68",
+      "note": "",
+      "already_published": false,
+      "text": "🍅 VACANCY #68 | Greenhouse Workers - Greece 🇬🇷\n\n📍 Location: Crete\n🏢 Employer: greenhouse vegetable farm (tomatoes, cucumbers)\n👥 Places: 20\n💰 Salary: €850-950 / month (net)\n🏠 Accommodation: provided free by employer\n⏰ Schedule: 6 days/week, 8 hours/day\n📄 Contract: 1 year (extension possible)\n\n✅ Requirements:\n• Age: 20-55\n• Farm or greenhouse experience preferred\n• Basic English\n• Ready for warm greenhouse work ☀️\n\n⚠️ Only 20 places. Hundreds will apply. We select - no exceptions.\n\n━━━━━━━━━━━━━━\n✅ Want to apply? Send your CV + vacancy code"
+    },
+    {
+      "id": "a2",
+      "title": "Прилёт - с документами (1 чел)",
+      "publish_at": "2026-12-01T19:30:00+05:30",
+      "kind": "post",
+      "images": [
+        "arrival_02.jpg"
+      ],
+      "vacancy": null,
+      "note": "",
+      "already_published": false,
+      "text": "✈️ Visa ✅ Flight ✅ New job ✅\n\nAnother candidate from our selection has arrived 🙌\nDocuments checked, contract signed, everything legal 📄\n\n👉 This could be you. But only if you are ready.\n\n━━━━━━━━━━━━━━\n✅ Want to apply? Send your CV + vacancy code"
+    },
+    {
+      "id": "o6",
+      "title": "Офис - приходите к нам",
+      "publish_at": "2026-12-02T10:00:00+05:30",
+      "kind": "post",
+      "images": [
+        "office_07.jpg"
+      ],
+      "vacancy": null,
+      "note": "",
+      "already_published": false,
+      "text": "🤝 Our door is open\n\n📍 Northgate Workforce office - Sofia, Bulgaria 🇧🇬🇪🇺\n\nWant to see who you are working with? Candidates can visit us in person 🏢\nMessage our manager before you come - we will book the time for you 📅\n\nA real agency has a real office. Always check that ✅\n\n━━━━━━━━━━━━━━\n✅ Want to apply? Send your CV + vacancy code"
+    },
+    {
+      "id": "d68",
+      "title": "Греция - как проверить документ",
+      "publish_at": "2026-12-02T13:00:00+05:30",
+      "kind": "post",
+      "images": [
+        "doc_gr.jpg"
+      ],
+      "vacancy": null,
+      "note": "",
+      "already_published": false,
+      "text": "🇬🇷 Greece: how to check your work approval 🔍\n\nA real Greek work approval:\n✔️ Comes from the Decentralised Administration (government)\n✔️ Has a protocol number and date\n✔️ Has a stamp and signature\n✔️ Is sent to the Greek consulate where you apply for the visa\n\n⚠️ If someone sends you only a \"WhatsApp photo\" without these details - be careful ❌\n\n📌 Save this post to check any offer you get.\n\n⚠️ Our selection is strict - we decide who goes, and every step is backed by real documents.\n\n━━━━━━━━━━━━━━\n✅ Want to apply? Send your CV + vacancy code"
+    },
+    {
+      "id": "v69",
+      "title": "Вакансия #69 · Беларусь",
+      "publish_at": "2026-12-02T16:30:00+05:30",
+      "kind": "post",
+      "images": [
+        "vac_69.jpg"
+      ],
+      "vacancy": "#69",
+      "note": "",
+      "already_published": false,
+      "text": "🏗 VACANCY #69 | Construction Workers - Belarus 🇧🇾\n\n📍 Location: Minsk\n🏢 Employer: residential construction company\n👥 Places: 40\n💰 Salary: $700-900 / month\n🏠 Accommodation: provided by employer\n⏰ Schedule: 6 days/week\n📄 Contract: 1 year+\n\n✅ Requirements:\n• Age: 20-50\n• Construction experience (mason, carpenter, steel fixer, helper)\n• Basic English\n• Strong, healthy, ready for outdoor work 💪\n\n⚠️ 40 places - hundreds will apply. Experience is checked. We decide who goes.\n\n━━━━━━━━━━━━━━\n✅ Want to apply? Send your CV + vacancy code"
+    },
+    {
+      "id": "o7",
+      "title": "Офис - команда",
+      "publish_at": "2026-12-02T20:00:00+05:30",
+      "kind": "post",
+      "images": [
+        "office_08.jpg"
+      ],
+      "vacancy": null,
+      "note": "",
+      "already_published": false,
+      "text": "🏛 The people behind every vacancy 🤝\n\nEvery day our team in Sofia 🇧🇬:\n🔍 checks CVs candidate by candidate\n📞 talks to employers across Europe\n📄 prepares contracts and work permits\n\nThat's why our selection is strict - employers trust us, and we keep it that way ✅\n\n━━━━━━━━━━━━━━\n✅ Want to apply? Send your CV + vacancy code"
+    },
+    {
+      "id": "s69",
+      "title": "Беларусь - пример визы",
+      "publish_at": "2026-12-03T10:00:00+05:30",
+      "kind": "post",
+      "images": [
+        "visa_by2.jpg"
+      ],
+      "vacancy": null,
+      "note": "",
+      "already_published": false,
+      "text": "🇧🇾 Belarus work visa - what a real one looks like 🛂\n\n✔️ Sticker in the passport with hologram\n✔️ Issued by the Belarus embassy\n✔️ Visa type, dates and number of entries printed clearly\n\n⚠️ Check every time: your name and passport number must match EXACTLY. One wrong letter - and you won't be allowed to board ✈️❌\n\n📌 Save this post.\n\n🔒 Personal data hidden for privacy.\n\n━━━━━━━━━━━━━━\n✅ Want to apply? Send your CV + vacancy code"
+    },
+    {
+      "id": "p5",
+      "title": "Как проходит отбор",
+      "publish_at": "2026-12-03T13:30:00+05:30",
+      "kind": "post",
+      "images": [
+        "selection.jpg"
+      ],
+      "vacancy": null,
+      "note": "",
+      "already_published": false,
+      "text": "🔍 How our selection works\n\n1️⃣ You send CV + vacancy code 📄\n2️⃣ Our team checks experience and documents 🧐\n3️⃣ Shortlist: selected candidates get a short text questionnaire 📝\n4️⃣ The employer confirms ✅\n5️⃣ Work permit and visa 🛂\n6️⃣ Flight and start of work ✈️\n\n⚠️ We can stop the process at any step if something doesn't match. The decision is always ours.\n\n🟢 Open now: #67 Poland · #68 Greece · #69 Belarus\n\n━━━━━━━━━━━━━━\n✅ Want to apply? Send your CV + vacancy code"
+    },
+    {
+      "id": "o8",
+      "title": "Офис - много CV",
+      "publish_at": "2026-12-03T18:00:00+05:30",
+      "kind": "post",
+      "images": [
+        "office_09.jpg"
+      ],
+      "vacancy": null,
+      "note": "",
+      "already_published": false,
+      "text": "💼 Long day at the office - many new CVs for #67, #68 and #69 📄📄📄\n\nWe read every one 👀\nComment 🔥 if you already sent yours\n\n━━━━━━━━━━━━━━\n✅ Want to apply? Send your CV + vacancy code"
+    },
+    {
+      "id": "o9",
+      "title": "Офис - шортлисты",
+      "publish_at": "2026-12-04T12:00:00+05:30",
+      "kind": "post",
+      "images": [
+        "office_12.jpg"
+      ],
+      "vacancy": null,
+      "note": "",
+      "already_published": false,
+      "text": "📍 Sofia office, Bulgaria 🇧🇬🇪🇺\n\nShortlists for #67, #68 and #69 are being formed this week 📝\nIf you were selected - our manager will write to you 📩\n\nNot selected yet? Make sure your CV shows real experience 💪\n\n━━━━━━━━━━━━━━\n✅ Want to apply? Send your CV + vacancy code"
+    },
+    {
+      "id": "c67",
+      "title": "Вакансия #67 закрыта",
+      "publish_at": "2026-12-05T12:00:00+05:30",
+      "kind": "post",
+      "images": [
+        "closed_67.jpg"
+      ],
+      "vacancy": null,
+      "note": "",
+      "already_published": false,
+      "text": "🔒 VACANCY #67 - CLOSED ✅\n🇵🇱 Warehouse Workers - Poland\n\nSelection is complete. The group for this employer is formed 👥\nThank you to everyone who applied 🙏\n\nDidn't make it this time? Prepare your CV and documents now 📄\n🔔 Keep notifications on - new vacancies are coming.\n\n━━━━━━━━━━━━━━\n✅ Want to apply? Send your CV + vacancy code"
+    },
+    {
+      "id": "c68",
+      "title": "Вакансия #68 закрыта",
+      "publish_at": "2026-12-06T12:00:00+05:30",
+      "kind": "post",
+      "images": [
+        "closed_68.jpg"
+      ],
+      "vacancy": null,
+      "note": "",
+      "already_published": false,
+      "text": "🔒 VACANCY #68 - CLOSED ✅\n🇬🇷 Greenhouse Workers - Greece\n\nSelection is complete. The group for this employer is formed 👥\nThank you to everyone who applied 🙏\n\nDidn't make it this time? Prepare your CV and documents now 📄\n🔔 Keep notifications on - new vacancies are coming.\n\n━━━━━━━━━━━━━━\n✅ Want to apply? Send your CV + vacancy code"
+    },
+    {
+      "id": "c69",
+      "title": "Вакансия #69 закрыта",
+      "publish_at": "2026-12-07T12:00:00+05:30",
+      "kind": "post",
+      "images": [
+        "closed_69.jpg"
+      ],
+      "vacancy": null,
+      "note": "",
+      "already_published": false,
+      "text": "🔒 VACANCY #69 - CLOSED ✅\n🇧🇾 Construction Workers - Belarus\n\nSelection is complete. The group for this employer is formed 👥\nThank you to everyone who applied 🙏\n\nDidn't make it this time? Prepare your CV and documents now 📄\n🔔 Keep notifications on - new vacancies are coming.\n\n━━━━━━━━━━━━━━\n✅ Want to apply? Send your CV + vacancy code"
     }
   ]
 }
