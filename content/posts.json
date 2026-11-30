@@ -578,7 +578,7 @@
     },
     {
       "id": "v68",
-      "title": "Вакансия #68 · Греция",
+      "title": "Вакансия #68 · Греция (упаковка, 10 мест)",
       "publish_at": "2026-12-01T16:00:00+05:30",
       "kind": "post",
       "images": [
@@ -587,7 +587,7 @@
       "vacancy": "#68",
       "note": "",
       "already_published": false,
-      "text": "🍅 VACANCY #68 | Greenhouse Workers - Greece 🇬🇷\n\n📍 Location: Crete\n🏢 Employer: greenhouse vegetable farm (tomatoes, cucumbers)\n👥 Places: 20\n💰 Salary: €850-950 / month (net)\n🏠 Accommodation: provided free by employer\n⏰ Schedule: 6 days/week, 8 hours/day\n📄 Contract: 1 year (extension possible)\n\n✅ Requirements:\n• Age: 20-55\n• Farm or greenhouse experience preferred\n• Basic English\n• Ready for warm greenhouse work ☀️\n\n⚠️ Only 20 places. Hundreds will apply. We select - no exceptions.\n\n━━━━━━━━━━━━━━\n✅ Want to apply? Send your CV + vacancy code"
+      "text": "📦 VACANCY #68 | Packaging Workers - Greece 🇬🇷\n\n🏢 Employer: packaging production plant\n👥 Places: 10 only\n💰 Salary: €950-1,050 / month (net)\n🏠 Accommodation: provided\n⏰ Schedule: shifts, 5-6 days/week\n📄 Contract: 1 year+\n\n✅ Requirements:\n• Age: 20-50\n• Factory, packing or production experience is a plus\n• Basic English\n• Careful and fast with hands 🎯\n\n⚠️ Only 10 places. Hundreds will apply. We select - no exceptions.\n\n━━━━━━━━━━━━━━\n✅ Want to apply? Send your CV + vacancy code"
     },
     {
       "id": "a2",
@@ -730,7 +730,7 @@
       "vacancy": null,
       "note": "",
       "already_published": false,
-      "text": "🔒 VACANCY #68 - CLOSED ✅\n🇬🇷 Greenhouse Workers - Greece\n\nSelection is complete. The group for this employer is formed 👥\nThank you to everyone who applied 🙏\n\nDidn't make it this time? Prepare your CV and documents now 📄\n🔔 Keep notifications on - new vacancies are coming.\n\n━━━━━━━━━━━━━━\n✅ Want to apply? Send your CV + vacancy code"
+      "text": "🔒 VACANCY #68 - CLOSED ✅\n🇬🇷 Packaging Workers - Greece\n\nSelection is complete. The group for this employer is formed 👥\nThank you to everyone who applied 🙏\n\nDidn't make it this time? Prepare your CV and documents now 📄\n🔔 Keep notifications on - new vacancies are coming.\n\n━━━━━━━━━━━━━━\n✅ Want to apply? Send your CV + vacancy code"
     },
     {
       "id": "c69",
@@ -744,6 +744,45 @@
       "note": "",
       "already_published": false,
       "text": "🔒 VACANCY #69 - CLOSED ✅\n🇧🇾 Construction Workers - Belarus\n\nSelection is complete. The group for this employer is formed 👥\nThank you to everyone who applied 🙏\n\nDidn't make it this time? Prepare your CV and documents now 📄\n🔔 Keep notifications on - new vacancies are coming.\n\n━━━━━━━━━━━━━━\n✅ Want to apply? Send your CV + vacancy code"
+    },
+    {
+      "id": "o10",
+      "title": "Офис - сегодня (белый пиджак)",
+      "publish_at": "2026-11-30T17:30:00+05:30",
+      "kind": "post",
+      "images": [
+        "office_10.jpg"
+      ],
+      "vacancy": null,
+      "note": "",
+      "already_published": false,
+      "text": "💼 Northgate office, Sofia 🇧🇬🇪🇺\n\nNew CVs are coming in every hour 📄📄📄\nOur team checks each one - experience, passport, contacts 🔍\n\n💡 Tip: write your vacancy code in the first message. It saves time for you and for us ✅\n\n━━━━━━━━━━━━━━\n✅ Want to apply? Send your CV + vacancy code"
+    },
+    {
+      "id": "vh1",
+      "title": "Виза на руках - скоро вылет",
+      "publish_at": "2026-11-30T20:30:00+05:30",
+      "kind": "post",
+      "images": [
+        "visa_hand_1.jpg"
+      ],
+      "vacancy": null,
+      "note": "",
+      "already_published": false,
+      "text": "🛂✅ Visa in hand!\n\nAnother candidate from our selection just collected his work visa 🙌\nNext stop - Europe ✈️🇪🇺\n\nCV ➡️ Selection ➡️ Documents ➡️ Visa ➡️ Flight\nEvery step legal, every step on paper 📄\n\n🔒 Personal data hidden for privacy.\n\n👉 Next could be you. Get your CV ready.\n\n━━━━━━━━━━━━━━\n✅ Want to apply? Send your CV + vacancy code"
+    },
+    {
+      "id": "o11",
+      "title": "Офис - завтра",
+      "publish_at": "2026-12-01T14:30:00+05:30",
+      "kind": "post",
+      "images": [
+        "office_01.jpg"
+      ],
+      "vacancy": null,
+      "note": "",
+      "already_published": false,
+      "text": "☀️ Good morning from the Northgate office 🇧🇬🇪🇺\n\nToday: calls with employers, contracts, and shortlists for open vacancies 📞📄\n\nSent your CV already? Comment 🔥\n\n━━━━━━━━━━━━━━\n✅ Want to apply? Send your CV + vacancy code"
     }
   ]
 }
