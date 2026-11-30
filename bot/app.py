@@ -45,6 +45,8 @@ def load_posts():
                 c.execute("insert or ignore into state(id,status) values(?, 'published')", (p["id"],))
             else:
                 c.execute("insert or ignore into state(id) values(?)", (p["id"],))
+                if p.get("ready") is True:  # owner asked in chat to queue this post (no phone access to panel)
+                    c.execute("update state set ready=1 where id=? and status='draft'", (p["id"],))
         st = {r[0]: {"ready": bool(r[1]), "status": r[2], "published_at": r[3], "error": r[4]}
               for r in c.execute("select * from state")}
     for p in posts:
