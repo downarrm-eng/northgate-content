@@ -444,139 +444,6 @@
       "already_published": false
     },
     {
-      "id": "o3",
-      "title": "Офис - кандидат в гостях (1 фото)",
-      "publish_at": "2026-11-26T11:30:00+05:30",
-      "kind": "post",
-      "images": [
-        "office5.jpg"
-      ],
-      "vacancy": null,
-      "note": "",
-      "already_published": false,
-      "text": "🏢 Guests at the Northgate office 🤝\n📍 Sofia, Bulgaria 🇧🇬🇪🇺\n\n📄 Contracts checked line by line\n🔍 CVs reviewed one by one\n📞 Calls with employers across Europe\n\nOur door is open - candidates can visit us in person 🤝\n\nReal office. Real team. Real jobs 💼\n\n━━━━━━━━━━━━━━\n✅ Want to apply? Send your CV + vacancy code"
-    },
-    {
-      "id": "vid1",
-      "title": "Видео - интервью в аэропорту (субтитры)",
-      "publish_at": "2026-11-26T14:30:00+05:30",
-      "kind": "post",
-      "images": [],
-      "video": "arrival_video_1.mp4",
-      "vacancy": null,
-      "note": "",
-      "already_published": false,
-      "text": "🎥 Straight from the airport ✈️\n\nTwo guys from India 🇮🇳 just landed. Sewing machine operators 🧵 First time working abroad 🌍\n\nWe asked them one simple question - what is your dream? 💭\n\n❤️ Help the family\n🏠 Build their own house\n💍 Save for the wedding\n\nReal people. Real contracts. Real start 💪\nYour story can be next 👇\n\n━━━━━━━━━━━━━━\n✅ Want to apply? Send your CV + vacancy code"
-    },
-    {
-      "id": "vid2",
-      "title": "Видео - интервью в аэропорту (повтор, не вышло 26.11)",
-      "publish_at": "2026-11-29T12:00:00+05:30",
-      "kind": "post",
-      "images": [],
-      "vacancy": null,
-      "note": "",
-      "already_published": false,
-      "text": "🎥 Straight from the airport ✈️\n\nTwo guys from India 🇮🇳 just landed. Sewing machine operators 🧵 First time working abroad 🌍\n\nWe asked them one simple question - what is your dream? 💭\n\n❤️ Help the family\n🏠 Build their own house\n💍 Save for the wedding\n\nReal people. Real contracts. Real start 💪\nYour story can be next 👇\n\n━━━━━━━━━━━━━━\n✅ Want to apply? Send your CV + vacancy code",
-      "video": "arrival_video_1.mp4"
-    },
-    {
-      "id": "o4",
-      "title": "Офис - день разбора CV",
-      "publish_at": "2026-11-29T17:00:00+05:30",
-      "kind": "post",
-      "images": [
-        "office_04.jpg"
-      ],
-      "vacancy": null,
-      "note": "",
-      "already_published": false,
-      "text": "📋 CV day at the Northgate office 💼\n\nThe team is going through new applications one by one 🔍\n\nWhat we look at first:\n✔️ Real work experience\n✔️ Passport valid 2+ years\n✔️ Clear contact details\n\n💡 A clear CV = a faster answer. Simple 📄\n\n━━━━━━━━━━━━━━\n✅ Want to apply? Send your CV + vacancy code"
-    },
-    {
-      "id": "a5",
-      "title": "Прилёт - 3 человека с документами",
-      "publish_at": "2026-11-29T20:00:00+05:30",
-      "kind": "post",
-      "images": [
-        "arrival_05.jpg"
-      ],
-      "vacancy": null,
-      "note": "",
-      "already_published": false,
-      "text": "✈️ Landed with documents in hand 📄🙌\n\nThree more workers started their new job abroad this week 🌍\n\nSame path for everyone:\n📄 CV ➡️ 🔍 Selection ➡️ 🛂 Visa ➡️ ✈️ Flight\n\nNo shortcuts, no \"fast visa\" stories - just the right documents and the right attitude ✅\n\n🔔 New vacancies are coming this week. Get your CV ready 📄\n\n━━━━━━━━━━━━━━\n✅ Want to apply? Send your CV + vacancy code"
-    },
-    {
-      "id": "v67",
-      "title": "Вакансия #67 · Польша",
-      "publish_at": "2026-11-30T12:00:00+05:30",
-      "kind": "post",
-      "images": [
-        "vac_67.jpg"
-      ],
-      "vacancy": "#67",
-      "note": "",
-      "already_published": false,
-      "text": "📦 VACANCY #67 | Warehouse Workers - Poland 🇵🇱\n\n📍 Location: Poznań region\n🏢 Employer: logistics warehouse (e-commerce)\n👥 Places: 30\n💰 Salary: €1,000-1,150 / month (net)\n🏠 Accommodation: provided, small monthly deduction\n⏰ Schedule: shifts, 5-6 days/week\n📄 Contract: 1 year+\n\n✅ Requirements:\n• Age: 20-50\n• Warehouse, packing or loading experience is a plus\n• Basic English\n• Ready for shift work 💪\n\n⚠️ 30 places - hundreds of applications expected. Selection is strict. We decide who goes.\n\n━━━━━━━━━━━━━━\n✅ Want to apply? Send your CV + vacancy code"
-    },
-    {
-      "id": "o5",
-      "title": "Офис - только официальные сборы",
-      "publish_at": "2026-11-30T15:30:00+05:30",
-      "kind": "post",
-      "images": [
-        "office_06.jpg"
-      ],
-      "vacancy": null,
-      "note": "",
-      "already_published": false,
-      "text": "💶 Let's talk about money - honestly 🤝\n\nWith Northgate you pay 0% commission.\nOnly official fees:\n🏛 Government work-permit fee\n🛂 Embassy visa fee\n\nNo hidden \"agent fees\", no \"pay first and we will see\" ❌\nEvery payment is backed by an official document 📄\n\n📍 Our office: Sofia, Bulgaria 🇧🇬🇪🇺\n\n━━━━━━━━━━━━━━\n✅ Want to apply? Send your CV + vacancy code"
-    },
-    {
-      "id": "a1",
-      "title": "Прилёт - с документами (1 чел)",
-      "publish_at": "2026-11-30T19:00:00+05:30",
-      "kind": "post",
-      "images": [
-        "arrival_01.jpg"
-      ],
-      "vacancy": null,
-      "note": "",
-      "already_published": false,
-      "text": "🛬 \"Is it real?\" - yes, it is 😄\n\nOne more of our candidates just landed, documents in hand 📄✈️\nA few months ago he sent us his CV. Today he starts work in Europe 🇪🇺\n\nHundreds apply. The prepared ones go ✅\n\n━━━━━━━━━━━━━━\n✅ Want to apply? Send your CV + vacancy code"
-    },
-    {
-      "id": "q4",
-      "title": "Опрос - когда готов выехать",
-      "publish_at": "2026-12-01T10:00:00+05:30",
-      "kind": "poll",
-      "images": [],
-      "vacancy": null,
-      "note": "",
-      "already_published": false,
-      "text": "",
-      "poll": {
-        "question": "✈️ When are you ready to start work abroad?",
-        "options": [
-          "🔥 Right now",
-          "📅 In 1-2 months",
-          "🗓 In 3-6 months",
-          "🤔 Just looking"
-        ]
-      }
-    },
-    {
-      "id": "d67",
-      "title": "Польша - как проходит процесс",
-      "publish_at": "2026-12-01T13:00:00+05:30",
-      "kind": "post",
-      "images": [],
-      "vacancy": null,
-      "note": "",
-      "already_published": false,
-      "text": "🇵🇱 How the legal way to work in Poland looks 📄\n\n1️⃣ The employer applies for your work permit (zezwolenie na pracę) in Poland 🏛\n2️⃣ The permit is issued - original document with stamp and number\n3️⃣ You apply for a national D-type work visa at the Polish consulate 🛂\n4️⃣ Visa sticker in your passport ➡️ flight ✈️\n\n⚠️ Be careful:\n❌ No work permit = no work visa\n❌ A Schengen tourist visa is NOT a work visa\n❌ Nobody can \"skip\" step 1\n\n📌 Save this post to check any offer you get.\n\n⚠️ Our selection is strict - we decide who goes, and every step is backed by real documents.\n\n━━━━━━━━━━━━━━\n✅ Want to apply? Send your CV + vacancy code"
-    },
-    {
       "id": "v68",
       "title": "Вакансия #68 · Греция (упаковка, 10 мест)",
       "publish_at": "2026-12-01T16:00:00+05:30",
@@ -589,162 +456,6 @@
       "already_published": false,
       "text": "📦 VACANCY #68 | Packaging Workers - Greece 🇬🇷\n\n🏢 Employer: packaging production plant\n👥 Places: 10 only\n💰 Salary: €950-1,050 / month (net)\n🏠 Accommodation: provided\n⏰ Schedule: shifts, 5-6 days/week\n📄 Contract: 1 year+\n\n✅ Requirements:\n• Age: 20-50\n• Factory, packing or production experience is a plus\n• Basic English\n• Careful and fast with hands 🎯\n\n⚠️ Only 10 places. Hundreds will apply. We select - no exceptions.\n\n━━━━━━━━━━━━━━\n✅ Want to apply? Send your CV + vacancy code",
       "ready": true
-    },
-    {
-      "id": "a2",
-      "title": "Прилёт - с документами (1 чел)",
-      "publish_at": "2026-12-01T19:30:00+05:30",
-      "kind": "post",
-      "images": [
-        "arrival_02.jpg"
-      ],
-      "vacancy": null,
-      "note": "",
-      "already_published": false,
-      "text": "✈️ Visa ✅ Flight ✅ New job ✅\n\nAnother candidate from our selection has arrived 🙌\nDocuments checked, contract signed, everything legal 📄\n\n👉 This could be you. But only if you are ready.\n\n━━━━━━━━━━━━━━\n✅ Want to apply? Send your CV + vacancy code"
-    },
-    {
-      "id": "o6",
-      "title": "Офис - приходите к нам",
-      "publish_at": "2026-12-02T10:00:00+05:30",
-      "kind": "post",
-      "images": [
-        "office_07.jpg"
-      ],
-      "vacancy": null,
-      "note": "",
-      "already_published": false,
-      "text": "🤝 Our door is open\n\n📍 Northgate Workforce office - Sofia, Bulgaria 🇧🇬🇪🇺\n\nWant to see who you are working with? Candidates can visit us in person 🏢\nMessage our manager before you come - we will book the time for you 📅\n\nA real agency has a real office. Always check that ✅\n\n━━━━━━━━━━━━━━\n✅ Want to apply? Send your CV + vacancy code"
-    },
-    {
-      "id": "d68",
-      "title": "Греция - как проверить документ",
-      "publish_at": "2026-12-02T13:00:00+05:30",
-      "kind": "post",
-      "images": [
-        "doc_gr.jpg"
-      ],
-      "vacancy": null,
-      "note": "",
-      "already_published": false,
-      "text": "🇬🇷 Greece: how to check your work approval 🔍\n\nA real Greek work approval:\n✔️ Comes from the Decentralised Administration (government)\n✔️ Has a protocol number and date\n✔️ Has a stamp and signature\n✔️ Is sent to the Greek consulate where you apply for the visa\n\n⚠️ If someone sends you only a \"WhatsApp photo\" without these details - be careful ❌\n\n📌 Save this post to check any offer you get.\n\n⚠️ Our selection is strict - we decide who goes, and every step is backed by real documents.\n\n━━━━━━━━━━━━━━\n✅ Want to apply? Send your CV + vacancy code"
-    },
-    {
-      "id": "v69",
-      "title": "Вакансия #69 · Беларусь",
-      "publish_at": "2026-12-02T16:30:00+05:30",
-      "kind": "post",
-      "images": [
-        "vac_69.jpg"
-      ],
-      "vacancy": "#69",
-      "note": "",
-      "already_published": false,
-      "text": "🏗 VACANCY #69 | Construction Workers - Belarus 🇧🇾\n\n📍 Location: Minsk\n🏢 Employer: residential construction company\n👥 Places: 40\n💰 Salary: $700-900 / month\n🏠 Accommodation: provided by employer\n⏰ Schedule: 6 days/week\n📄 Contract: 1 year+\n\n✅ Requirements:\n• Age: 20-50\n• Construction experience (mason, carpenter, steel fixer, helper)\n• Basic English\n• Strong, healthy, ready for outdoor work 💪\n\n⚠️ 40 places - hundreds will apply. Experience is checked. We decide who goes.\n\n━━━━━━━━━━━━━━\n✅ Want to apply? Send your CV + vacancy code"
-    },
-    {
-      "id": "o7",
-      "title": "Офис - команда",
-      "publish_at": "2026-12-02T20:00:00+05:30",
-      "kind": "post",
-      "images": [
-        "office_08.jpg"
-      ],
-      "vacancy": null,
-      "note": "",
-      "already_published": false,
-      "text": "🏛 The people behind every vacancy 🤝\n\nEvery day our team in Sofia 🇧🇬:\n🔍 checks CVs candidate by candidate\n📞 talks to employers across Europe\n📄 prepares contracts and work permits\n\nThat's why our selection is strict - employers trust us, and we keep it that way ✅\n\n━━━━━━━━━━━━━━\n✅ Want to apply? Send your CV + vacancy code"
-    },
-    {
-      "id": "s69",
-      "title": "Беларусь - пример визы",
-      "publish_at": "2026-12-03T10:00:00+05:30",
-      "kind": "post",
-      "images": [
-        "visa_by2.jpg"
-      ],
-      "vacancy": null,
-      "note": "",
-      "already_published": false,
-      "text": "🇧🇾 Belarus work visa - what a real one looks like 🛂\n\n✔️ Sticker in the passport with hologram\n✔️ Issued by the Belarus embassy\n✔️ Visa type, dates and number of entries printed clearly\n\n⚠️ Check every time: your name and passport number must match EXACTLY. One wrong letter - and you won't be allowed to board ✈️❌\n\n📌 Save this post.\n\n🔒 Personal data hidden for privacy.\n\n━━━━━━━━━━━━━━\n✅ Want to apply? Send your CV + vacancy code"
-    },
-    {
-      "id": "p5",
-      "title": "Как проходит отбор",
-      "publish_at": "2026-12-03T13:30:00+05:30",
-      "kind": "post",
-      "images": [
-        "selection.jpg"
-      ],
-      "vacancy": null,
-      "note": "",
-      "already_published": false,
-      "text": "🔍 How our selection works\n\n1️⃣ You send CV + vacancy code 📄\n2️⃣ Our team checks experience and documents 🧐\n3️⃣ Shortlist: selected candidates get a short text questionnaire 📝\n4️⃣ The employer confirms ✅\n5️⃣ Work permit and visa 🛂\n6️⃣ Flight and start of work ✈️\n\n⚠️ We can stop the process at any step if something doesn't match. The decision is always ours.\n\n🟢 Open now: #67 Poland · #68 Greece · #69 Belarus\n\n━━━━━━━━━━━━━━\n✅ Want to apply? Send your CV + vacancy code"
-    },
-    {
-      "id": "o8",
-      "title": "Офис - много CV",
-      "publish_at": "2026-12-03T18:00:00+05:30",
-      "kind": "post",
-      "images": [
-        "office_09.jpg"
-      ],
-      "vacancy": null,
-      "note": "",
-      "already_published": false,
-      "text": "💼 Long day at the office - many new CVs for #67, #68 and #69 📄📄📄\n\nWe read every one 👀\nComment 🔥 if you already sent yours\n\n━━━━━━━━━━━━━━\n✅ Want to apply? Send your CV + vacancy code"
-    },
-    {
-      "id": "o9",
-      "title": "Офис - шортлисты",
-      "publish_at": "2026-12-04T12:00:00+05:30",
-      "kind": "post",
-      "images": [
-        "office_12.jpg"
-      ],
-      "vacancy": null,
-      "note": "",
-      "already_published": false,
-      "text": "📍 Sofia office, Bulgaria 🇧🇬🇪🇺\n\nShortlists for #67, #68 and #69 are being formed this week 📝\nIf you were selected - our manager will write to you 📩\n\nNot selected yet? Make sure your CV shows real experience 💪\n\n━━━━━━━━━━━━━━\n✅ Want to apply? Send your CV + vacancy code"
-    },
-    {
-      "id": "c67",
-      "title": "Вакансия #67 закрыта",
-      "publish_at": "2026-12-05T12:00:00+05:30",
-      "kind": "post",
-      "images": [
-        "closed_67.jpg"
-      ],
-      "vacancy": null,
-      "note": "",
-      "already_published": false,
-      "text": "🔒 VACANCY #67 - CLOSED ✅\n🇵🇱 Warehouse Workers - Poland\n\nSelection is complete. The group for this employer is formed 👥\nThank you to everyone who applied 🙏\n\nDidn't make it this time? Prepare your CV and documents now 📄\n🔔 Keep notifications on - new vacancies are coming.\n\n━━━━━━━━━━━━━━\n✅ Want to apply? Send your CV + vacancy code"
-    },
-    {
-      "id": "c68",
-      "title": "Вакансия #68 закрыта",
-      "publish_at": "2026-12-06T12:00:00+05:30",
-      "kind": "post",
-      "images": [
-        "closed_68.jpg"
-      ],
-      "vacancy": null,
-      "note": "",
-      "already_published": false,
-      "text": "🔒 VACANCY #68 - CLOSED ✅\n🇬🇷 Packaging Workers - Greece\n\nSelection is complete. The group for this employer is formed 👥\nThank you to everyone who applied 🙏\n\nDidn't make it this time? Prepare your CV and documents now 📄\n🔔 Keep notifications on - new vacancies are coming.\n\n━━━━━━━━━━━━━━\n✅ Want to apply? Send your CV + vacancy code"
-    },
-    {
-      "id": "c69",
-      "title": "Вакансия #69 закрыта",
-      "publish_at": "2026-12-07T12:00:00+05:30",
-      "kind": "post",
-      "images": [
-        "closed_69.jpg"
-      ],
-      "vacancy": null,
-      "note": "",
-      "already_published": false,
-      "text": "🔒 VACANCY #69 - CLOSED ✅\n🇧🇾 Construction Workers - Belarus\n\nSelection is complete. The group for this employer is formed 👥\nThank you to everyone who applied 🙏\n\nDidn't make it this time? Prepare your CV and documents now 📄\n🔔 Keep notifications on - new vacancies are coming.\n\n━━━━━━━━━━━━━━\n✅ Want to apply? Send your CV + vacancy code"
     },
     {
       "id": "o10",
@@ -823,6 +534,544 @@
           "🌏 Other country"
         ]
       }
+    },
+    {
+      "id": "w2_vid",
+      "title": "Видео - интервью в аэропорту (ни разу не выходило)",
+      "publish_at": "2026-12-03T10:00:00+05:30",
+      "kind": "post",
+      "images": [],
+      "vacancy": null,
+      "note": "",
+      "already_published": false,
+      "text": "🎥 Straight from the airport ✈️\n\nTwo guys from India 🇮🇳 just landed. Sewing machine operators 🧵 First time working abroad 🌍\n\nWe asked them one simple question - what is your dream? 💭\n\n❤️ Help the family\n🏠 Build their own house\n💍 Save for the wedding\n\nReal people. Real contracts. Real start 💪\nYour story can be next 👇\n\n━━━━━━━━━━━━━━\n✅ Want to apply? Send your CV + vacancy code",
+      "ready": true,
+      "video": "arrival_video_1.mp4"
+    },
+    {
+      "id": "w2_n1",
+      "title": "Новость: Греция-Индия, соглашение по сельхозработникам",
+      "publish_at": "2026-12-03T13:00:00+05:30",
+      "kind": "post",
+      "images": [],
+      "vacancy": null,
+      "note": "",
+      "already_published": false,
+      "text": "📰 NEWS | Greece 🇬🇷 + India 🇮🇳\n\nIn early November 2026 Greece and India signed a deal focused on organized, LEGAL recruitment of agricultural workers from India 🌾\n\nWhat it means for you:\n✅ More farm jobs in Greece in 2027\n✅ Legal route = work permit + work visa\n❌ No \"tourist visa and find a job later\"\n\n🇬🇷 Greece vacancies come regularly on this channel - keep notifications on 🔔\n\nSource: Greek City Times\n\n━━━━━━━━━━━━━━\n✅ Want to apply? Send your CV + vacancy code",
+      "ready": true
+    },
+    {
+      "id": "w2_o04",
+      "title": "Офис - день разбора CV",
+      "publish_at": "2026-12-03T16:00:00+05:30",
+      "kind": "post",
+      "images": [
+        "office_04.jpg"
+      ],
+      "vacancy": null,
+      "note": "",
+      "already_published": false,
+      "text": "📋 CV day at the Northgate office 💼\n\nThe team is going through new applications one by one 🔍\n\nWhat we look at first:\n✔️ Real work experience\n✔️ Passport valid 2+ years\n✔️ Clear contact details\n\n💡 A clear CV = a faster answer 📄\n\n━━━━━━━━━━━━━━\n✅ Want to apply? Send your CV + vacancy code",
+      "ready": true
+    },
+    {
+      "id": "w2_q1",
+      "title": "Опрос - профессия",
+      "publish_at": "2026-12-03T19:00:00+05:30",
+      "kind": "poll",
+      "images": [],
+      "vacancy": null,
+      "note": "",
+      "already_published": false,
+      "text": "",
+      "ready": true,
+      "poll": {
+        "question": "🛠 What is your main trade?",
+        "options": [
+          "🏗 Construction",
+          "🏭 Factory / production",
+          "🌾 Farm / agriculture",
+          "📦 Warehouse / packing",
+          "🔥 Welding / technical",
+          "🚚 Driver / delivery"
+        ]
+      }
+    },
+    {
+      "id": "w2_c68",
+      "title": "#68 Греция закрыта",
+      "publish_at": "2026-12-04T10:00:00+05:30",
+      "kind": "post",
+      "images": [
+        "closed_68.jpg"
+      ],
+      "vacancy": null,
+      "note": "ЖДЁТ КАРТИНКУ от Романа (промпт в файле) - потом Claude поставит на публикацию",
+      "already_published": false,
+      "text": "🔒 VACANCY #68 - CLOSED ✅\n🇬🇷 Packaging Workers - Greece\n\nSelection is complete. The group for this employer is formed 👥\nThank you to everyone who applied 🙏\n\nDidn't make it this time? Keep your CV ready 📄\n🔔 New vacancies are already on the channel.\n\n━━━━━━━━━━━━━━\n✅ Want to apply? Send your CV + vacancy code"
+    },
+    {
+      "id": "w2_v71",
+      "title": "Вакансия #71 Хорватия, стройка",
+      "publish_at": "2026-12-04T12:30:00+05:30",
+      "kind": "post",
+      "images": [
+        "vac_71.jpg"
+      ],
+      "vacancy": "#71",
+      "note": "ЖДЁТ КАРТИНКУ от Романа (промпт в файле) - потом Claude поставит на публикацию",
+      "already_published": false,
+      "text": "🏗 VACANCY #71 | Construction Workers - Croatia 🇭🇷\n\n📍 Location: Zagreb\n🏢 Employer: construction company (residential projects)\n👥 Places: 25\n💰 Salary: €950-1,150 / month (net)\n🏠 Accommodation: provided\n⏰ Schedule: 6 days/week\n📄 Contract: 1 year+\n\n✅ Requirements:\n• Age: 20-50\n• Construction experience (mason, carpenter, steel fixer, helper)\n• Basic English\n\n⚠️ 25 places - hundreds of applications expected. Selection is strict. We decide who goes.\n\n━━━━━━━━━━━━━━\n✅ Want to apply? Send your CV + vacancy code"
+    },
+    {
+      "id": "w2_o06",
+      "title": "Офис - только официальные сборы",
+      "publish_at": "2026-12-04T16:00:00+05:30",
+      "kind": "post",
+      "images": [
+        "office_06.jpg"
+      ],
+      "vacancy": null,
+      "note": "",
+      "already_published": false,
+      "text": "💶 Let's talk about money - honestly 🤝\n\nWith Northgate you pay 0% commission.\nOnly official fees:\n🏛 Government work-permit fee\n🛂 Embassy visa fee\n\nNo hidden \"agent fees\", no \"pay first and we will see\" ❌\nEvery payment is backed by an official document 📄\n\n📍 Our office: Sofia, Bulgaria 🇧🇬🇪🇺\n\n━━━━━━━━━━━━━━\n✅ Want to apply? Send your CV + vacancy code",
+      "ready": true
+    },
+    {
+      "id": "w2_t1",
+      "title": "Текст: 7 признаков фейкового агента",
+      "publish_at": "2026-12-04T19:30:00+05:30",
+      "kind": "post",
+      "images": [],
+      "vacancy": null,
+      "note": "",
+      "already_published": false,
+      "text": "🚩 7 RED FLAGS of a fake job agent\n\n1️⃣ \"Pay now, visa in 7 days\" ⏱\n2️⃣ No office address - only WhatsApp 📱\n3️⃣ They ask money to a personal account 💸\n4️⃣ They promise a job without seeing your CV 🤷\n5️⃣ \"Tourist visa now, work permit later\" ❌\n6️⃣ Salary that sounds too good to be true 💰\n7️⃣ They rush you: \"Last place, pay today!\" 🔥\n\nSeen even ONE of these? Stop and check twice ✋\n\n✅ A real agency: real office, real documents, official fees only.\n📌 Save this post and send it to a friend.\n\n━━━━━━━━━━━━━━\n✅ Want to apply? Send your CV + vacancy code",
+      "ready": true
+    },
+    {
+      "id": "w2_n2",
+      "title": "Новость: Германия и индийские работники",
+      "publish_at": "2026-12-05T10:00:00+05:30",
+      "kind": "post",
+      "images": [],
+      "vacancy": null,
+      "note": "",
+      "already_published": false,
+      "text": "📰 NEWS | Germany 🇩🇪 wants Indian workers\n\n📈 Germany raised its target of work visas for skilled Indians from 20,000 to 90,000 per year\n⚡ Visa processing for skilled workers was cut from 9 months to about 2 weeks, fully online\n💶 A Handelsblatt study: Indians in Germany earn a median €5,393/month gross - more than the German median\n\n⚠️ Important: most of these visas are for SKILLED workers with recognized qualifications and often some German language.\n\n🇩🇪 Want Germany? Start a German course now - it doubles your chances 💪\n\n━━━━━━━━━━━━━━\n✅ Want to apply? Send your CV + vacancy code",
+      "ready": true
+    },
+    {
+      "id": "w2_v72",
+      "title": "Вакансия #72 Румыния, мебельная фабрика",
+      "publish_at": "2026-12-05T12:30:00+05:30",
+      "kind": "post",
+      "images": [
+        "vac_72.jpg"
+      ],
+      "vacancy": "#72",
+      "note": "ЖДЁТ КАРТИНКУ от Романа (промпт в файле) - потом Claude поставит на публикацию",
+      "already_published": false,
+      "text": "🪑 VACANCY #72 | Furniture Factory Workers - Romania 🇷🇴\n\n🏢 Employer: furniture manufacturing plant\n👥 Places: 30\n💰 Salary: €700-850 / month (net)\n🏠 Accommodation: provided\n⏰ Schedule: shifts, 5-6 days/week\n📄 Contract: 1 year+\n\n✅ Requirements:\n• Age: 20-50\n• Factory, wood or assembly experience is a plus\n• Basic English\n\n⚠️ 30 places - hundreds of applications expected. Selection is strict. We decide who goes.\n\n━━━━━━━━━━━━━━\n✅ Want to apply? Send your CV + vacancy code"
+    },
+    {
+      "id": "w2_o07",
+      "title": "Офис - приходите к нам",
+      "publish_at": "2026-12-05T16:00:00+05:30",
+      "kind": "post",
+      "images": [
+        "office_07.jpg"
+      ],
+      "vacancy": null,
+      "note": "",
+      "already_published": false,
+      "text": "🤝 Our door is open\n\n📍 Northgate Workforce office - Sofia, Bulgaria 🇧🇬🇪🇺\n\nWant to see who you are working with? Candidates can visit us in person 🏢\nMessage our manager before you come - we will book the time for you 📅\n\nA real agency has a real office. Always check that ✅\n\n━━━━━━━━━━━━━━\n✅ Want to apply? Send your CV + vacancy code",
+      "ready": true
+    },
+    {
+      "id": "w2_m7",
+      "title": "Мем 7",
+      "publish_at": "2026-12-05T19:30:00+05:30",
+      "kind": "post",
+      "images": [
+        "meme_7.jpg"
+      ],
+      "vacancy": null,
+      "note": "ЖДЁТ КАРТИНКУ от Романа (промпт в файле) - потом Claude поставит на публикацию",
+      "already_published": false,
+      "text": "😅 Every single time...\n\nTag a friend who does this 👇"
+    },
+    {
+      "id": "w2_c70",
+      "title": "#70 Германия закрыта",
+      "publish_at": "2026-12-06T10:00:00+05:30",
+      "kind": "post",
+      "images": [
+        "closed_70.jpg"
+      ],
+      "vacancy": null,
+      "note": "ЖДЁТ КАРТИНКУ от Романа (промпт в файле) - потом Claude поставит на публикацию",
+      "already_published": false,
+      "text": "🔒 VACANCY #70 - CLOSED ✅\n🇩🇪 Poultry Farm Workers - Germany\n\nSelection is complete. The group for this employer is formed 👥\nThank you to everyone who applied 🙏\n\nDidn't make it this time? Keep your CV ready 📄\n🔔 New vacancies are already on the channel.\n\n━━━━━━━━━━━━━━\n✅ Want to apply? Send your CV + vacancy code"
+    },
+    {
+      "id": "w2_v73",
+      "title": "Вакансия #73 Сербия, сварщики",
+      "publish_at": "2026-12-06T12:30:00+05:30",
+      "kind": "post",
+      "images": [
+        "vac_73.jpg"
+      ],
+      "vacancy": "#73",
+      "note": "ЖДЁТ КАРТИНКУ от Романа (промпт в файле) - потом Claude поставит на публикацию",
+      "already_published": false,
+      "text": "🔥 VACANCY #73 | Welders (MIG/MAG) - Serbia 🇷🇸\n\n🏢 Employer: metal structures manufacturer\n👥 Places: 15\n💰 Salary: €900-1,100 / month (net)\n🏠 Accommodation: provided\n⏰ Schedule: 5-6 days/week\n📄 Contract: 1 year+\n\n✅ Requirements:\n• Age: 20-50\n• 2+ years welding experience (MIG/MAG)\n• Practical test before selection\n• Basic English\n\n⚠️ 15 places - hundreds of applications expected. Selection is strict. We decide who goes.\n\n━━━━━━━━━━━━━━\n✅ Want to apply? Send your CV + vacancy code"
+    },
+    {
+      "id": "w2_o08",
+      "title": "Офис - команда",
+      "publish_at": "2026-12-06T16:00:00+05:30",
+      "kind": "post",
+      "images": [
+        "office_08.jpg"
+      ],
+      "vacancy": null,
+      "note": "",
+      "already_published": false,
+      "text": "🏛 The people behind every vacancy 🤝\n\nEvery day our team in Sofia 🇧🇬:\n🔍 checks CVs candidate by candidate\n📞 talks to employers across Europe\n📄 prepares contracts and work permits\n\nThat's why our selection is strict - employers trust us, and we keep it that way ✅\n\n━━━━━━━━━━━━━━\n✅ Want to apply? Send your CV + vacancy code",
+      "ready": true
+    },
+    {
+      "id": "w2_q2",
+      "title": "Опрос - чего боишься",
+      "publish_at": "2026-12-06T19:30:00+05:30",
+      "kind": "poll",
+      "images": [],
+      "vacancy": null,
+      "note": "",
+      "already_published": false,
+      "text": "",
+      "ready": true,
+      "poll": {
+        "question": "😬 What worries you most about working abroad?",
+        "options": [
+          "💸 Losing money to a fake agent",
+          "🛂 Visa refusal",
+          "🗣 Language",
+          "🏠 Accommodation",
+          "🤷 Nothing - I'm ready!"
+        ]
+      }
+    },
+    {
+      "id": "w2_t2",
+      "title": "Текст: английский для работы",
+      "publish_at": "2026-12-07T11:00:00+05:30",
+      "kind": "post",
+      "images": [],
+      "vacancy": null,
+      "note": "",
+      "already_published": false,
+      "text": "🗣 SUNDAY ENGLISH | 5 phrases for your first day at work\n\n1️⃣ \"Good morning, I am new here.\"\n2️⃣ \"Can you show me, please?\"\n3️⃣ \"I don't understand. Please say it again slowly.\"\n4️⃣ \"Where do I take a break?\"\n5️⃣ \"Is this correct?\"\n\n💡 Basic English = easier selection + better job.\nPractice these out loud today 🎤\n\nWhich phrase is hardest for you? Comment 👇\n\n━━━━━━━━━━━━━━\n✅ Want to apply? Send your CV + vacancy code",
+      "ready": true
+    },
+    {
+      "id": "w2_o09",
+      "title": "Офис - воскресенье, отбор",
+      "publish_at": "2026-12-07T14:00:00+05:30",
+      "kind": "post",
+      "images": [
+        "office_09.jpg"
+      ],
+      "vacancy": null,
+      "note": "",
+      "already_published": false,
+      "text": "📍 Sofia office, Bulgaria 🇧🇬🇪🇺\n\nEven on weekends we read your messages 📩\nShortlists for open vacancies are being formed this week 📝\n\nIf you are selected - our manager will write to you personally.\n\n━━━━━━━━━━━━━━\n✅ Want to apply? Send your CV + vacancy code",
+      "ready": true
+    },
+    {
+      "id": "w2_i1",
+      "title": "Инфо-карточка: Миф и факт",
+      "publish_at": "2026-12-07T18:00:00+05:30",
+      "kind": "post",
+      "images": [
+        "info_1.jpg"
+      ],
+      "vacancy": null,
+      "note": "ЖДЁТ КАРТИНКУ от Романа (промпт в файле) - потом Claude поставит на публикацию",
+      "already_published": false,
+      "text": "❌ MYTH vs ✅ FACT\n\n❌ \"With a Schengen tourist visa I can find work in Europe\"\n✅ You need a work permit + a WORK visa. Tourist visa = no legal job.\n\n❌ \"Paying more = faster visa\"\n✅ Embassies work by their own schedule. Nobody can buy a faster decision.\n\n❌ \"An agent can guarantee a visa\"\n✅ Only the embassy decides. An honest agency prepares documents correctly - that's all.\n\n📌 Save and share 🔁\n\n━━━━━━━━━━━━━━\n✅ Want to apply? Send your CV + vacancy code"
+    },
+    {
+      "id": "w2_n3",
+      "title": "Новость: Италия, квоты 2027",
+      "publish_at": "2026-12-08T10:00:00+05:30",
+      "kind": "post",
+      "images": [],
+      "vacancy": null,
+      "note": "",
+      "already_published": false,
+      "text": "📰 NEWS | Italy 🇮🇹 opens 165,850 places for non-EU workers in 2027\n\nItaly's \"Decreto Flussi\" sets the legal quotas for foreign workers 📄\n\n🗓 Key dates (applications by EMPLOYERS):\n🌾 12 January 2027 - seasonal agriculture\n🏨 9 February 2027 - seasonal tourism\n🏭 16 February 2027 - non-seasonal jobs\n\n⚠️ The employer applies for your work permit (nulla osta) on these days. Without it - no work visa for Italy.\n\n🇮🇹 Italy vacancies will appear on this channel - keep your passport and CV ready 📄\n\n━━━━━━━━━━━━━━\n✅ Want to apply? Send your CV + vacancy code",
+      "ready": true
+    },
+    {
+      "id": "w2_v74",
+      "title": "Вакансия #74 Италия, теплицы",
+      "publish_at": "2026-12-08T12:30:00+05:30",
+      "kind": "post",
+      "images": [
+        "vac_74.jpg"
+      ],
+      "vacancy": "#74",
+      "note": "ЖДЁТ КАРТИНКУ от Романа (промпт в файле) - потом Claude поставит на публикацию",
+      "already_published": false,
+      "text": "🍅 VACANCY #74 | Greenhouse Workers - Italy 🇮🇹\n\n📍 Location: Southern Italy\n🏢 Employer: vegetable greenhouse farm\n👥 Places: 20\n💰 Salary: €1,100-1,250 / month (net)\n🏠 Accommodation: €150 / month\n⏰ Schedule: 6 days/week\n📄 Contract: 1 year+\n\n✅ Requirements:\n• Age: 20-55\n• Farm or greenhouse experience preferred\n• Basic English\n\n⚠️ 20 places - hundreds of applications expected. Selection is strict. We decide who goes.\n\n━━━━━━━━━━━━━━\n✅ Want to apply? Send your CV + vacancy code"
+    },
+    {
+      "id": "w2_o12",
+      "title": "Офис - звонки работодателям",
+      "publish_at": "2026-12-08T16:00:00+05:30",
+      "kind": "post",
+      "images": [
+        "office_12.jpg"
+      ],
+      "vacancy": null,
+      "note": "",
+      "already_published": false,
+      "text": "📞 Monday = employer calls day ☕\n\nNew requests from employers in Croatia, Romania, Italy and more are coming in 🌍\n\nThat's where new vacancies come from - and they appear here first 🔔\n\n━━━━━━━━━━━━━━\n✅ Want to apply? Send your CV + vacancy code",
+      "ready": true
+    },
+    {
+      "id": "w2_t3",
+      "title": "Текст: что взять с собой",
+      "publish_at": "2026-12-08T19:30:00+05:30",
+      "kind": "post",
+      "images": [],
+      "vacancy": null,
+      "note": "",
+      "already_published": false,
+      "text": "🧳 PACKING LIST for December-January arrival in Europe ❄️\n\n📄 Passport + visa (and 2 photocopies)\n📄 Contract + work permit copy\n📱 Phone + charger + EU adapter 🔌\n🧥 Warm jacket, gloves, hat - it can be -5°C!\n👟 Good work shoes\n💊 Basic medicines you use\n💶 Some cash for the first days\n\n💡 Keep documents in your hand luggage, not in the suitcase!\n\n📌 Save this post for your flight ✈️\n\n━━━━━━━━━━━━━━\n✅ Want to apply? Send your CV + vacancy code",
+      "ready": true
+    },
+    {
+      "id": "w2_t4",
+      "title": "Текст: ответы на частые вопросы",
+      "publish_at": "2026-12-09T10:00:00+05:30",
+      "kind": "post",
+      "images": [],
+      "vacancy": null,
+      "note": "",
+      "already_published": false,
+      "text": "❓ TOP 5 questions from our DMs\n\n1️⃣ \"Do you take commission?\" - No. 0% commission. Only official government and visa fees.\n2️⃣ \"Is there an interview?\" - No. Shortlisted candidates get a short text questionnaire 📝\n3️⃣ \"How long does it take?\" - Depends on the country: usually 2-6 months for permit + visa.\n4️⃣ \"Can I bring my family?\" - Not at the start. First the job, then the options.\n5️⃣ \"Where is your office?\" - Sofia, Bulgaria 🇧🇬. You can visit us.\n\nMore questions? Write to our manager 👇\n\n━━━━━━━━━━━━━━\n✅ Want to apply? Send your CV + vacancy code",
+      "ready": true
+    },
+    {
+      "id": "w2_v75",
+      "title": "Вакансия #75 Польша, склад",
+      "publish_at": "2026-12-09T12:30:00+05:30",
+      "kind": "post",
+      "images": [
+        "vac_75.jpg"
+      ],
+      "vacancy": "#75",
+      "note": "ЖДЁТ КАРТИНКУ от Романа (промпт в файле) - потом Claude поставит на публикацию",
+      "already_published": false,
+      "text": "📦 VACANCY #75 | Warehouse Workers - Poland 🇵🇱\n\n📍 Location: Poznań region\n🏢 Employer: logistics warehouse (e-commerce)\n👥 Places: 30\n💰 Salary: €1,000-1,150 / month (net)\n🏠 Accommodation: provided, small monthly deduction\n⏰ Schedule: shifts, 5-6 days/week\n📄 Contract: 1 year+\n\n✅ Requirements:\n• Age: 20-50\n• Warehouse, packing or loading experience is a plus\n• Basic English\n\n⚠️ 30 places - hundreds of applications expected. Selection is strict. We decide who goes.\n\n━━━━━━━━━━━━━━\n✅ Want to apply? Send your CV + vacancy code"
+    },
+    {
+      "id": "w2_o05",
+      "title": "Офис - вечер",
+      "publish_at": "2026-12-09T16:00:00+05:30",
+      "kind": "post",
+      "images": [
+        "office_05.jpg"
+      ],
+      "vacancy": null,
+      "note": "",
+      "already_published": false,
+      "text": "💼 Long day at the office - many new CVs for the open vacancies 📄📄📄\n\nWe read every one 👀\nComment 🔥 if you already sent yours\n\n━━━━━━━━━━━━━━\n✅ Want to apply? Send your CV + vacancy code",
+      "ready": true
+    },
+    {
+      "id": "w2_m8",
+      "title": "Мем 8",
+      "publish_at": "2026-12-09T19:30:00+05:30",
+      "kind": "post",
+      "images": [
+        "meme_8.jpg"
+      ],
+      "vacancy": null,
+      "note": "ЖДЁТ КАРТИНКУ от Романа (промпт в файле) - потом Claude поставит на публикацию",
+      "already_published": false,
+      "text": "😂 True or not?\n\nComment 😂 if this is you"
+    },
+    {
+      "id": "w2_n4",
+      "title": "Новость: Польша ужесточает",
+      "publish_at": "2026-12-10T10:00:00+05:30",
+      "kind": "post",
+      "images": [],
+      "vacancy": null,
+      "note": "",
+      "already_published": false,
+      "text": "📰 NEWS | Poland 🇵🇱 is getting stricter\n\n📉 In the first half of 2026 Poland issued about 69,000 new work permits - half of the same period in 2025\n🔒 New rules: more checks on employers, online-only applications\n❌ Work on a Schengen visa from ANOTHER country is not allowed in Poland\n\nWhat it means for you:\n✅ Only real employers with clean records get permits\n❌ \"Cheap fast visa\" offers for Poland are a big red flag 🚩\n\nSource: Polish Radio / Interior Ministry data\n\n━━━━━━━━━━━━━━\n✅ Want to apply? Send your CV + vacancy code",
+      "ready": true
+    },
+    {
+      "id": "w2_v76",
+      "title": "Вакансия #76 Венгрия, сборка",
+      "publish_at": "2026-12-10T12:30:00+05:30",
+      "kind": "post",
+      "images": [
+        "vac_76.jpg"
+      ],
+      "vacancy": "#76",
+      "note": "ЖДЁТ КАРТИНКУ от Романа (промпт в файле) - потом Claude поставит на публикацию",
+      "already_published": false,
+      "text": "⚙️ VACANCY #76 | Assembly Line Operators - Hungary 🇭🇺\n\n🏢 Employer: electronics components factory\n👥 Places: 20\n💰 Salary: €850-1,000 / month (net)\n🏠 Accommodation: provided\n⏰ Schedule: 3 shifts, 5 days/week\n📄 Contract: 1 year+\n\n✅ Requirements:\n• Age: 20-50\n• Good eyesight, careful hands\n• Factory experience is a plus\n• Basic English\n\n⚠️ 20 places - hundreds of applications expected. Selection is strict. We decide who goes.\n\n━━━━━━━━━━━━━━\n✅ Want to apply? Send your CV + vacancy code"
+    },
+    {
+      "id": "w2_o11",
+      "title": "Офис - кандидат в гостях",
+      "publish_at": "2026-12-10T16:00:00+05:30",
+      "kind": "post",
+      "images": [
+        "office_11.jpg"
+      ],
+      "vacancy": null,
+      "note": "",
+      "already_published": false,
+      "text": "🤝 Guests at the Northgate office\n\nCandidates and partners visit us in Sofia 🇧🇬 to see everything with their own eyes 👀\n\nWe like it. A real agency has nothing to hide ✅\n\n━━━━━━━━━━━━━━\n✅ Want to apply? Send your CV + vacancy code",
+      "ready": true
+    },
+    {
+      "id": "w2_q3",
+      "title": "Опрос - опыт",
+      "publish_at": "2026-12-10T19:30:00+05:30",
+      "kind": "poll",
+      "images": [],
+      "vacancy": null,
+      "note": "",
+      "already_published": false,
+      "text": "",
+      "ready": true,
+      "poll": {
+        "question": "📊 How many years of work experience do you have?",
+        "options": [
+          "🌱 Less than 1 year",
+          "💪 1-3 years",
+          "🔥 3-5 years",
+          "🏆 5+ years"
+        ]
+      }
+    },
+    {
+      "id": "w2_i2",
+      "title": "Инфо-карточка: путь в 6 шагов",
+      "publish_at": "2026-12-11T10:00:00+05:30",
+      "kind": "post",
+      "images": [
+        "info_2.jpg"
+      ],
+      "vacancy": null,
+      "note": "ЖДЁТ КАРТИНКУ от Романа (промпт в файле) - потом Claude поставит на публикацию",
+      "already_published": false,
+      "text": "🗺 YOUR PATH TO A JOB IN EUROPE - 6 steps\n\n1️⃣ CV + vacancy code 📄\n2️⃣ Selection 🔍\n3️⃣ Short questionnaire 📝\n4️⃣ Work permit 🏛\n5️⃣ Work visa 🛂\n6️⃣ Flight and start ✈️\n\nEvery step on paper. No shortcuts ✅\n\n━━━━━━━━━━━━━━\n✅ Want to apply? Send your CV + vacancy code"
+    },
+    {
+      "id": "w2_t5",
+      "title": "Текст: как тратится зарплата",
+      "publish_at": "2026-12-11T13:00:00+05:30",
+      "kind": "post",
+      "images": [],
+      "vacancy": null,
+      "note": "",
+      "already_published": false,
+      "text": "💶 SALARY MATH | What does €1,000/month really look like?\n\n🏠 Accommodation: €0-150 (often provided)\n🍲 Food: €150-200 if you cook yourself\n📱 Phone + transport: €30-50\n💰 Left to save or send home: €600-800 💸\n\n💡 The workers who save the most cook together and don't buy every new phone 😄\n\nHow much do you plan to send home every month? 👇\n\n━━━━━━━━━━━━━━\n✅ Want to apply? Send your CV + vacancy code",
+      "ready": true
+    },
+    {
+      "id": "w2_c71",
+      "title": "#71 Хорватия закрыта",
+      "publish_at": "2026-12-11T17:00:00+05:30",
+      "kind": "post",
+      "images": [
+        "closed_71.jpg"
+      ],
+      "vacancy": null,
+      "note": "ЖДЁТ КАРТИНКУ от Романа (промпт в файле) - потом Claude поставит на публикацию",
+      "already_published": false,
+      "text": "🔒 VACANCY #71 - CLOSED ✅\n🇭🇷 Construction Workers - Croatia\n\nSelection is complete. The group for this employer is formed 👥\nThank you to everyone who applied 🙏\n\nDidn't make it this time? Keep your CV ready 📄\n🔔 New vacancies are already on the channel.\n\n━━━━━━━━━━━━━━\n✅ Want to apply? Send your CV + vacancy code"
+    },
+    {
+      "id": "w2_m9",
+      "title": "Мем 9",
+      "publish_at": "2026-12-11T20:00:00+05:30",
+      "kind": "post",
+      "images": [
+        "meme_9.jpg"
+      ],
+      "vacancy": null,
+      "note": "ЖДЁТ КАРТИНКУ от Романа (промпт в файле) - потом Claude поставит на публикацию",
+      "already_published": false,
+      "text": "🤣 Send this to your friend who is still waiting for \"the agent\" 👇"
+    },
+    {
+      "id": "w2_n5",
+      "title": "Новость: Европа - главное направление",
+      "publish_at": "2026-12-12T10:00:00+05:30",
+      "kind": "post",
+      "images": [],
+      "vacancy": null,
+      "note": "",
+      "already_published": false,
+      "text": "📰 NEWS | Europe is the new direction for South Asian workers 🌍\n\n🇷🇴 Romania keeps an annual quota of around 100,000 work permits for foreign workers\n🇷🇴 Romania was the #1 European destination for Nepali workers this year - about 24,800 people\n🇭🇷 Croatia, 🇷🇸 Serbia, 🇬🇷 Greece, 🇧🇬 Bulgaria and 🇲🇹 Malta are also on the list\n\n💡 Europe needs workers. But only the LEGAL way works long-term ✅\n\nSources: Embassy of India in Bucharest, Kathmandu Post\n\n━━━━━━━━━━━━━━\n✅ Want to apply? Send your CV + vacancy code",
+      "ready": true
+    },
+    {
+      "id": "w2_q4",
+      "title": "Опрос - когда готов",
+      "publish_at": "2026-12-12T13:00:00+05:30",
+      "kind": "poll",
+      "images": [],
+      "vacancy": null,
+      "note": "",
+      "already_published": false,
+      "text": "",
+      "ready": true,
+      "poll": {
+        "question": "✈️ When are you ready to start work abroad?",
+        "options": [
+          "🔥 Right now",
+          "📅 In 1-2 months",
+          "🗓 In 3-6 months",
+          "🤔 Just looking"
+        ]
+      }
+    },
+    {
+      "id": "w2_c72",
+      "title": "#72 Румыния закрыта",
+      "publish_at": "2026-12-12T16:00:00+05:30",
+      "kind": "post",
+      "images": [
+        "closed_72.jpg"
+      ],
+      "vacancy": null,
+      "note": "ЖДЁТ КАРТИНКУ от Романа (промпт в файле) - потом Claude поставит на публикацию",
+      "already_published": false,
+      "text": "🔒 VACANCY #72 - CLOSED ✅\n🇷🇴 Furniture Factory Workers - Romania\n\nSelection is complete. The group for this employer is formed 👥\nThank you to everyone who applied 🙏\n\nDidn't make it this time? Keep your CV ready 📄\n🔔 New vacancies are already on the channel.\n\n━━━━━━━━━━━━━━\n✅ Want to apply? Send your CV + vacancy code"
+    },
+    {
+      "id": "w2_t6",
+      "title": "Текст: итоги недели",
+      "publish_at": "2026-12-12T19:30:00+05:30",
+      "kind": "post",
+      "images": [],
+      "vacancy": null,
+      "note": "Поставить, когда вакансии #71-76 выйдут (иначе итоги неверные)",
+      "already_published": false,
+      "text": "🗓 WEEK IN REVIEW\n\n🔒 Closed: #68 Greece · #70 Germany · #71 Croatia · #72 Romania\n🟢 Open now: #73 Serbia · #74 Italy · #75 Poland · #76 Hungary\n\nThank you for every CV 🙏\nNext week - new vacancies. Keep notifications on 🔔\n\n━━━━━━━━━━━━━━\n✅ Want to apply? Send your CV + vacancy code"
     }
   ]
 }
