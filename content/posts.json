@@ -1693,11 +1693,13 @@
       "title": "Профессия 1/12: Сварщик",
       "publish_at": "2026-12-26T14:30:00+05:30",
       "kind": "post",
-      "images": [],
+      "images": [
+        "w5_g01.jpg"
+      ],
       "video": null,
       "vacancy": "",
-      "note": "Черновик, ждёт решения Романа",
-      "ready": false,
+      "note": "",
+      "ready": true,
       "text": "🔥 WELDER | Trade guide 1/12\n\n🛠 The work: MIG/MAG, TIG or stick. Employers ask which one you do, not only \"I am a welder\"\n📄 Documents: certificate with your welding process and its expiry date\n📸 Show the employer: a short video of your weld and the finished seam\n\nℹ️ This is a guide, not a vacancy.\n\nIs this your trade? Write how many years 👇"
     },
     {
@@ -1705,11 +1707,13 @@
       "title": "Профессия 2/12: Каменщик",
       "publish_at": "2026-12-28T19:30:00+05:30",
       "kind": "post",
-      "images": [],
+      "images": [
+        "w5_g02.jpg"
+      ],
       "video": null,
       "vacancy": "",
-      "note": "Черновик, ждёт решения Романа",
-      "ready": false,
+      "note": "",
+      "ready": true,
       "text": "🧱 BRICKLAYER | Trade guide 2/12\n\n🛠 The work: brick, block, plaster. Often a team is paid by result, so ask how the work is counted\n📄 Documents: reference letter with dates from your last site\n📸 Show the employer: photos of walls you built, taken straight and in daylight\n\nℹ️ This is a guide, not a vacancy.\n\nIs this your trade? Write how many years 👇"
     },
     {
@@ -1717,11 +1721,13 @@
       "title": "Профессия 3/12: Арматурщик",
       "publish_at": "2026-12-29T14:30:00+05:30",
       "kind": "post",
-      "images": [],
+      "images": [
+        "w5_g03.jpg"
+      ],
       "video": null,
       "vacancy": "",
-      "note": "Черновик, ждёт решения Романа",
-      "ready": false,
+      "note": "",
+      "ready": true,
       "text": "🏗 STEEL FIXER | Trade guide 3/12\n\n🛠 The work: cutting, bending and tying rebar from a drawing\n📄 Documents: any proof that you can read a simple drawing\n📸 Show the employer: photos of slabs or columns before the concrete\n\nℹ️ This is a guide, not a vacancy.\n\nIs this your trade? Write how many years 👇"
     },
     {
@@ -1729,11 +1735,13 @@
       "title": "Профессия 4/12: Водитель погрузчика",
       "publish_at": "2027-01-02T19:30:00+05:30",
       "kind": "post",
-      "images": [],
+      "images": [
+        "w5_g04.jpg"
+      ],
       "video": null,
       "vacancy": "",
-      "note": "Черновик, ждёт решения Романа",
-      "ready": false,
+      "note": "",
+      "ready": true,
       "text": "🚜 FORKLIFT DRIVER | Trade guide 4/12\n\n🛠 The work: loading, stacking, warehouse scanning\n📄 Documents: forklift licence. A licence from India may not be valid abroad, so ask about local training\n📸 Show the employer: the type and weight of forklift you worked with\n\nℹ️ This is a guide, not a vacancy.\n\nIs this your trade? Write how many years 👇"
     },
     {
@@ -1741,11 +1749,13 @@
       "title": "Профессия 5/12: Упаковщик",
       "publish_at": "2027-01-03T19:30:00+05:30",
       "kind": "post",
-      "images": [],
+      "images": [
+        "w5_g05.jpg"
+      ],
       "video": null,
       "vacancy": "",
-      "note": "Черновик, ждёт решения Романа",
-      "ready": false,
+      "note": "",
+      "ready": true,
       "text": "📦 PACKER | Trade guide 5/12\n\n🛠 The work: packing, labels, checking quality, standing most of the shift\n📄 Documents: usually no diploma, but be ready for a medical check\n📸 Show the employer: your speed and shift experience, for example nights\n\nℹ️ This is a guide, not a vacancy.\n\nIs this your trade? Write how many years 👇"
     },
     {
@@ -1753,11 +1763,13 @@
       "title": "Профессия 6/12: Птицефабрика",
       "publish_at": "2027-01-05T14:30:00+05:30",
       "kind": "post",
-      "images": [],
+      "images": [
+        "w5_g06.jpg"
+      ],
       "video": null,
       "vacancy": "",
-      "note": "Черновик, ждёт решения Романа",
-      "ready": false,
+      "note": "",
+      "ready": true,
       "text": "🐔 POULTRY PLANT WORKER | Trade guide 6/12\n\n🛠 The work: cutting, sorting or packing in a cold room\n📄 Documents: a medical check is common in food jobs\n📸 Show the employer: an honest answer: are you OK with cold, smell and raw meat every day?\n\nℹ️ This is a guide, not a vacancy.\n\nIs this your trade? Write how many years 👇"
     },
     {
@@ -1765,11 +1777,13 @@
       "title": "Профессия 7/12: Швея",
       "publish_at": "2027-01-06T19:30:00+05:30",
       "kind": "post",
-      "images": [],
+      "images": [
+        "w5_g07.jpg"
+      ],
       "video": null,
       "vacancy": "",
-      "note": "Черновик, ждёт решения Романа",
-      "ready": false,
+      "note": "",
+      "ready": true,
       "text": "🧵 SEWING MACHINE OPERATOR | Trade guide 7/12\n\n🛠 The work: straight stitch, overlock, one operation many times a day\n📄 Documents: work letter from your last factory\n📸 Show the employer: a video of you sewing plus the names of your machines\n\nℹ️ This is a guide, not a vacancy.\n\nIs this your trade? Write how many years 👇"
     },
     {
