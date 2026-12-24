@@ -1066,9 +1066,11 @@
     {
       "id": "w3_01",
       "title": "Новость: соглашение Индия-ЕС, что оно меняет",
-      "publish_at": "2026-12-24T10:00:00+05:30",
+      "publish_at": "2026-12-24T13:00:00+05:30",
       "kind": "post",
-      "images": [],
+      "images": [
+        "w3_01.jpg"
+      ],
       "vacancy": null,
       "note": "",
       "already_published": false,
@@ -1077,7 +1079,7 @@
     {
       "id": "w3_02",
       "title": "Опрос: Рождество на работе",
-      "publish_at": "2026-12-24T19:30:00+05:30",
+      "publish_at": "2026-12-24T20:30:00+05:30",
       "kind": "poll",
       "images": [],
       "vacancy": null,
@@ -1099,7 +1101,9 @@
       "title": "С Рождеством",
       "publish_at": "2026-12-25T10:00:00+05:30",
       "kind": "post",
-      "images": [],
+      "images": [
+        "w3_03.jpg"
+      ],
       "vacancy": null,
       "note": "",
       "already_published": false,
@@ -1110,7 +1114,9 @@
       "title": "Закрытие приёма: #70, #73-#76",
       "publish_at": "2026-12-25T19:30:00+05:30",
       "kind": "post",
-      "images": [],
+      "images": [
+        "w3_04.jpg"
+      ],
       "vacancy": null,
       "note": "Заменяет посты «группа набрана». Перед выходом ответить тем, кто уже подал CV",
       "already_published": false,
@@ -1121,7 +1127,9 @@
       "title": "Чек-лист: 8 строк в контракте",
       "publish_at": "2026-12-26T10:00:00+05:30",
       "kind": "post",
-      "images": [],
+      "images": [
+        "w3_05.jpg"
+      ],
       "vacancy": null,
       "note": "",
       "already_published": false,
@@ -1152,7 +1160,9 @@
       "title": "Воскресный урок: 7 слов на стройке",
       "publish_at": "2026-12-27T10:00:00+05:30",
       "kind": "post",
-      "images": [],
+      "images": [
+        "w3_07.jpg"
+      ],
       "vacancy": null,
       "note": "",
       "already_published": false,
@@ -1163,7 +1173,9 @@
       "title": "Ответ на викторину gross/net",
       "publish_at": "2026-12-27T19:30:00+05:30",
       "kind": "post",
-      "images": [],
+      "images": [
+        "w3_08.jpg"
+      ],
       "vacancy": null,
       "note": "",
       "already_published": false,
@@ -1174,7 +1186,9 @@
       "title": "Новость: Беларусь, цифры",
       "publish_at": "2026-12-28T10:00:00+05:30",
       "kind": "post",
-      "images": [],
+      "images": [
+        "w3_09.jpg"
+      ],
       "vacancy": null,
       "note": "",
       "already_published": false,
@@ -1185,7 +1199,9 @@
       "title": "Юмор: типы кандидатов",
       "publish_at": "2026-12-28T19:30:00+05:30",
       "kind": "post",
-      "images": [],
+      "images": [
+        "w3_10.jpg"
+      ],
       "vacancy": null,
       "note": "",
       "already_published": false,
@@ -1196,7 +1212,9 @@
       "title": "Инфо: виза C и виза D",
       "publish_at": "2026-12-29T10:00:00+05:30",
       "kind": "post",
-      "images": [],
+      "images": [
+        "w3_11.jpg"
+      ],
       "vacancy": null,
       "note": "",
       "already_published": false,
@@ -1228,7 +1246,9 @@
       "title": "Безопасность: как проверить агента",
       "publish_at": "2026-12-30T10:00:00+05:30",
       "kind": "post",
-      "images": [],
+      "images": [
+        "w3_13.jpg"
+      ],
       "vacancy": null,
       "note": "Важно: кандидаты пойдут проверять Northgate на emigrate.gov.in. Ставить, когда готов ответ про регистрацию",
       "already_published": false,
@@ -1239,7 +1259,9 @@
       "title": "Лайфхак: разница во времени",
       "publish_at": "2026-12-30T19:30:00+05:30",
       "kind": "post",
-      "images": [],
+      "images": [
+        "w3_14.jpg"
+      ],
       "vacancy": null,
       "note": "",
       "already_published": false,
@@ -1250,7 +1272,9 @@
       "title": "Итоги года для кандидата",
       "publish_at": "2026-12-31T10:00:00+05:30",
       "kind": "post",
-      "images": [],
+      "images": [
+        "w3_15.jpg"
+      ],
       "vacancy": null,
       "note": "",
       "already_published": false,
@@ -1261,7 +1285,9 @@
       "title": "С Новым годом",
       "publish_at": "2026-12-31T19:30:00+05:30",
       "kind": "post",
-      "images": [],
+      "images": [
+        "w3_16.jpg"
+      ],
       "vacancy": null,
       "note": "",
       "already_published": false,
@@ -1293,7 +1319,9 @@
       "title": "Финансы: план первой зарплаты",
       "publish_at": "2027-01-01T19:30:00+05:30",
       "kind": "post",
-      "images": [],
+      "images": [
+        "w3_18.jpg"
+      ],
       "vacancy": null,
       "note": "",
       "already_published": false,
@@ -1304,7 +1332,9 @@
       "title": "Права работника",
       "publish_at": "2027-01-02T10:00:00+05:30",
       "kind": "post",
-      "images": [],
+      "images": [
+        "w3_19.jpg"
+      ],
       "vacancy": null,
       "note": "",
       "already_published": false,
@@ -1336,7 +1366,9 @@
       "title": "Воскресный урок: английский, безопасность",
       "publish_at": "2027-01-03T10:00:00+05:30",
       "kind": "post",
-      "images": [],
+      "images": [
+        "w3_21.jpg"
+      ],
       "vacancy": null,
       "note": "",
       "already_published": false,
@@ -1347,7 +1379,9 @@
       "title": "Инфо: номер 112",
       "publish_at": "2027-01-03T19:30:00+05:30",
       "kind": "post",
-      "images": [],
+      "images": [
+        "w3_22.jpg"
+      ],
       "vacancy": null,
       "note": "",
       "already_published": false,
@@ -1358,7 +1392,9 @@
       "title": "Новость: Италия, 12 января",
       "publish_at": "2027-01-04T10:00:00+05:30",
       "kind": "post",
-      "images": [],
+      "images": [
+        "w3_23.jpg"
+      ],
       "vacancy": null,
       "note": "",
       "already_published": false,
@@ -1369,7 +1405,9 @@
       "title": "Юмор: ожидание и реальность зимы",
       "publish_at": "2027-01-04T19:30:00+05:30",
       "kind": "post",
-      "images": [],
+      "images": [
+        "w3_24.jpg"
+      ],
       "vacancy": null,
       "note": "",
       "already_published": false,
@@ -1380,7 +1418,9 @@
       "title": "Чек-лист CV",
       "publish_at": "2027-01-05T10:00:00+05:30",
       "kind": "post",
-      "images": [],
+      "images": [
+        "w3_25.jpg"
+      ],
       "vacancy": null,
       "note": "",
       "already_published": false,
@@ -1411,7 +1451,9 @@
       "title": "Вопрос-ответ: спроси нас",
       "publish_at": "2027-01-06T10:00:00+05:30",
       "kind": "post",
-      "images": [],
+      "images": [
+        "w3_27.jpg"
+      ],
       "vacancy": null,
       "note": "",
       "already_published": false,
@@ -1437,6 +1479,45 @@
           "😂 Jokes"
         ]
       }
+    },
+    {
+      "id": "w3_29",
+      "title": "Сочельник",
+      "publish_at": "2026-12-24T17:00:00+05:30",
+      "kind": "post",
+      "images": [
+        "w3_29.jpg"
+      ],
+      "vacancy": null,
+      "note": "",
+      "already_published": false,
+      "text": "🕯 Christmas Eve\n\nTonight many tables in Europe are full, and many workers eat dinner in front of a phone screen.\n\nIf that is you: call home tonight 📞 Show them your room, your food, the snow outside. They want to see your face, not only a money transfer ❤️\n\nPeaceful evening to everyone 🎄"
+    },
+    {
+      "id": "w3_30",
+      "title": "Православное Рождество",
+      "publish_at": "2027-01-07T10:00:00+05:30",
+      "kind": "post",
+      "images": [
+        "w3_30.jpg"
+      ],
+      "vacancy": null,
+      "note": "",
+      "already_published": false,
+      "text": "⛪️ Today is Orthodox Christmas\n\nIn Belarus 🇧🇾 and Serbia 🇷🇸 people celebrate Christmas on 7 January, not only on 25 December.\n\nWorking there? Say \"S Rozhdestvom!\" to your Belarusian colleagues today. It means \"Merry Christmas\" and people really like it 😊\n\n💡 It is a public holiday, so many shops and offices are closed. Buy food in advance."
+    },
+    {
+      "id": "w3_31",
+      "title": "Макар Санкранти / Понгал",
+      "publish_at": "2027-01-15T09:00:00+05:30",
+      "kind": "post",
+      "images": [
+        "w3_31.jpg"
+      ],
+      "vacancy": null,
+      "note": "Дату сверить: 14 или 15 января, зависит от штата",
+      "already_published": false,
+      "text": "🪁 Happy Makar Sankranti! Happy Pongal!\n\nKites, til-gul, sweet pongal and a big family on the roof ☀️\nIf you are far from home this year, we wish you a warm day anyway.\n\nWhat do you call this holiday in your state? 👇"
     }
   ]
 }
