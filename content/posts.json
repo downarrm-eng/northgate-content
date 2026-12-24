@@ -1068,11 +1068,14 @@
       "title": "Новость: соглашение Индия-ЕС, что оно меняет",
       "publish_at": "2026-12-26T14:30:00+05:30",
       "kind": "post",
-      "images": [],
+      "images": [
+        "w3_01.jpg"
+      ],
       "vacancy": null,
-      "note": "Ждёт картинку от Романа",
+      "note": "",
       "already_published": false,
-      "text": "📰 NEWS | India 🇮🇳 and the EU 🇪🇺 signed a trade deal on 16 December\n\nMany people now write: \"Europe is open, no visa needed!\" Not true ❌\n\n✅ It helps mostly professionals who already have an employer or a client contract\n❌ It is NOT a general work visa\n❌ It does NOT let you fly to Europe and look for work\n\nFor factory, farm and construction jobs nothing changed: employer ➡️ permit ➡️ work visa ➡️ flight ✈️\n\nIf an agent sells you a \"new EU deal visa\" - walk away 🚩\n\nSource: Business Standard"
+      "text": "📰 NEWS | India 🇮🇳 and the EU 🇪🇺 signed a trade deal on 16 December\n\nMany people now write: \"Europe is open, no visa needed!\" Not true ❌\n\n✅ It helps mostly professionals who already have an employer or a client contract\n❌ It is NOT a general work visa\n❌ It does NOT let you fly to Europe and look for work\n\nFor factory, farm and construction jobs nothing changed: employer ➡️ permit ➡️ work visa ➡️ flight ✈️\n\nIf an agent sells you a \"new EU deal visa\" - walk away 🚩\n\nSource: Business Standard",
+      "ready": true
     },
     {
       "id": "w3_02",
@@ -1092,40 +1095,50 @@
           "🏠 No, holidays are for rest",
           "📞 Only if I can call home"
         ]
-      }
+      },
+      "ready": true
     },
     {
       "id": "w3_03",
       "title": "С Рождеством",
       "publish_at": "2026-12-25T10:00:00+05:30",
       "kind": "post",
-      "images": [],
+      "images": [
+        "w3_03.jpg"
+      ],
       "vacancy": null,
-      "note": "Ждёт картинку от Романа",
+      "note": "",
       "already_published": false,
-      "text": "🎄 Merry Christmas from Northgate Workforce!\n\nTo everyone celebrating today - peace, health and a full table ❤️\nTo everyone working today far from home - thank you. Your family knows why you do it 🙏\n\n📞 One small task for today: call your parents. Not a message. A call."
+      "text": "🎄 Merry Christmas from Northgate Workforce!\n\nTo everyone celebrating today - peace, health and a full table ❤️\nTo everyone working today far from home - thank you. Your family knows why you do it 🙏\n\n📞 One small task for today: call your parents. Not a message. A call.",
+      "ready": true
     },
     {
       "id": "w3_04",
       "title": "Закрытие приёма: #70, #73-#76",
       "publish_at": "2026-12-25T19:30:00+05:30",
       "kind": "post",
-      "images": [],
+      "images": [
+        "w3_04.jpg"
+      ],
       "vacancy": null,
-      "note": "Заменяет посты «группа набрана». Перед выходом ответить тем, кто уже подал CV Ждёт картинку от Романа",
+      "note": "",
       "already_published": false,
-      "text": "🔒 Applications closed: #70, #73, #74, #75, #76\n\nWe are not taking new CVs for these vacancies.\nPlease don't send documents or money to anyone for these codes ❌\n\nNew vacancies will be posted here with a new code 🔔"
+      "text": "🔒 Applications closed: #70, #73, #74, #75, #76\n\nWe are not taking new CVs for these vacancies.\nPlease don't send documents or money to anyone for these codes ❌\n\nNew vacancies will be posted here with a new code 🔔",
+      "ready": true
     },
     {
       "id": "w3_05",
       "title": "Чек-лист: 8 строк в контракте",
       "publish_at": "2026-12-26T10:00:00+05:30",
       "kind": "post",
-      "images": [],
+      "images": [
+        "w3_05.jpg"
+      ],
       "vacancy": null,
-      "note": "Ждёт картинку от Романа",
+      "note": "",
       "already_published": false,
-      "text": "📄 8 things to find in your contract BEFORE you sign\n\n1️⃣ Full company name and address\n2️⃣ Your exact job\n3️⃣ Salary - and is it gross or net?\n4️⃣ Hours per week\n5️⃣ Overtime pay\n6️⃣ Who pays for housing\n7️⃣ Start and end date\n8️⃣ How each side can end the contract\n\nOne of them is missing? Ask. A normal employer will answer 👍\n\n📌 Save this post"
+      "text": "📄 8 things to find in your contract BEFORE you sign\n\n1️⃣ Full company name and address\n2️⃣ Your exact job\n3️⃣ Salary - and is it gross or net?\n4️⃣ Hours per week\n5️⃣ Overtime pay\n6️⃣ Who pays for housing\n7️⃣ Start and end date\n8️⃣ How each side can end the contract\n\nOne of them is missing? Ask. A normal employer will answer 👍\n\n📌 Save this post",
+      "ready": true
     },
     {
       "id": "w3_06",
@@ -1145,62 +1158,78 @@
           "€1,200 plus bonus",
           "No idea 😅"
         ]
-      }
+      },
+      "ready": true
     },
     {
       "id": "w3_07",
       "title": "Воскресный урок: 7 слов на стройке",
       "publish_at": "2026-12-27T10:00:00+05:30",
       "kind": "post",
-      "images": [],
+      "images": [
+        "w3_07.jpg"
+      ],
       "vacancy": null,
-      "note": "Ждёт картинку от Романа",
+      "note": "",
       "already_published": false,
-      "text": "🗣 SUNDAY LESSON | 7 Russian words for work in Belarus 🇧🇾\n\nHello - Zdravstvuyte\nThank you - Spasibo\nYes / No - Da / Net\nHelp - Pomogite\nStop - Stoy\nWater - Voda\nI don't understand - Ya ne ponimayu\n\nSay each one 5 times out loud 🎤\nWhich one is the hardest? 👇"
+      "text": "🗣 SUNDAY LESSON | 7 Russian words for work in Belarus 🇧🇾\n\nHello - Zdravstvuyte\nThank you - Spasibo\nYes / No - Da / Net\nHelp - Pomogite\nStop - Stoy\nWater - Voda\nI don't understand - Ya ne ponimayu\n\nSay each one 5 times out loud 🎤\nWhich one is the hardest? 👇",
+      "ready": true
     },
     {
       "id": "w3_08",
       "title": "Ответ на викторину gross/net",
       "publish_at": "2026-12-27T19:30:00+05:30",
       "kind": "post",
-      "images": [],
+      "images": [
+        "w3_08.jpg"
+      ],
       "vacancy": null,
-      "note": "Ждёт картинку от Романа",
+      "note": "",
       "already_published": false,
-      "text": "🧠 Quiz answer: gross = BEFORE tax\n\nGross - what is written in many contracts 📄\nNet - what you really get in your hand 💶\n\nThe difference depends on the country and your situation.\nSo always ask one simple question: \"Is it gross or net?\"\n\nGot it right? Put 🔥"
+      "text": "🧠 Quiz answer: gross = BEFORE tax\n\nGross - what is written in many contracts 📄\nNet - what you really get in your hand 💶\n\nThe difference depends on the country and your situation.\nSo always ask one simple question: \"Is it gross or net?\"\n\nGot it right? Put 🔥",
+      "ready": true
     },
     {
       "id": "w3_09",
       "title": "Новость: Беларусь, цифры",
       "publish_at": "2026-12-28T10:00:00+05:30",
       "kind": "post",
-      "images": [],
+      "images": [
+        "w3_09.jpg"
+      ],
       "vacancy": null,
-      "note": "Ждёт картинку от Романа",
+      "note": "",
       "already_published": false,
-      "text": "📰 NEWS | Belarus 🇧🇾 hired 30,365 foreign workers in the first half of 2026\n\n📈 Almost 43% more than a year before\n🌍 India 🇮🇳 and Nepal 🇳🇵 are both in the top 10 countries\n\n⚠️ Belarus is in Europe but NOT in the EU. A Belarus visa does not let you enter Germany, Italy or other Schengen countries.\n\nKnow this before you choose 👍\n\nSource: Belsat, Interior Ministry data"
+      "text": "📰 NEWS | Belarus 🇧🇾 hired 30,365 foreign workers in the first half of 2026\n\n📈 Almost 43% more than a year before\n🌍 India 🇮🇳 and Nepal 🇳🇵 are both in the top 10 countries\n\n⚠️ Belarus is in Europe but NOT in the EU. A Belarus visa does not let you enter Germany, Italy or other Schengen countries.\n\nKnow this before you choose 👍\n\nSource: Belsat, Interior Ministry data",
+      "ready": true
     },
     {
       "id": "w3_10",
       "title": "Юмор: типы кандидатов",
       "publish_at": "2026-12-28T19:30:00+05:30",
       "kind": "post",
-      "images": [],
+      "images": [
+        "w3_10.jpg"
+      ],
       "vacancy": null,
-      "note": "Ждёт картинку от Романа",
+      "note": "",
       "already_published": false,
-      "text": "😂 4 types of people in our DMs\n\n👻 \"Hi\" ... and gone forever\n🚀 \"Sir I am ready today, flight when?\"\n🕵️ 27 questions, no CV\n😎 CV, passport, experience - all in one message\n\nBe honest, who are you? 👇"
+      "text": "😂 4 types of people in our DMs\n\n👻 \"Hi\" ... and gone forever\n🚀 \"Sir I am ready today, flight when?\"\n🕵️ 27 questions, no CV\n😎 CV, passport, experience - all in one message\n\nBe honest, who are you? 👇",
+      "ready": true
     },
     {
       "id": "w3_11",
       "title": "Инфо: виза C и виза D",
       "publish_at": "2026-12-29T10:00:00+05:30",
       "kind": "post",
-      "images": [],
+      "images": [
+        "w3_11.jpg"
+      ],
       "vacancy": null,
-      "note": "Ждёт картинку от Романа",
+      "note": "",
       "already_published": false,
-      "text": "🛂 Tourist, C or D? Simple explanation\n\n🏖 Tourist visa - you travel, you don't work\n📅 Type C - short stay, usually up to 90 days\n🏢 Type D - long stay, the usual one for a long work contract\n\nThe rules are different in every country. So look at what is printed on YOUR sticker and ask what it allows.\n\n❓ Not sure? Ask the embassy, not a friend of a friend."
+      "text": "🛂 Tourist, C or D? Simple explanation\n\n🏖 Tourist visa - you travel, you don't work\n📅 Type C - short stay, usually up to 90 days\n🏢 Type D - long stay, the usual one for a long work contract\n\nThe rules are different in every country. So look at what is printed on YOUR sticker and ask what it allows.\n\n❓ Not sure? Ask the embassy, not a friend of a friend.",
+      "ready": true
     },
     {
       "id": "w3_12",
@@ -1221,51 +1250,64 @@
           "🤝 Honest boss",
           "📄 Long contract"
         ]
-      }
+      },
+      "ready": true
     },
     {
       "id": "w3_13",
       "title": "Безопасность: как проверить агента",
       "publish_at": "2026-12-30T10:00:00+05:30",
       "kind": "post",
-      "images": [],
+      "images": [
+        "w3_13.jpg"
+      ],
       "vacancy": null,
-      "note": "Важно: кандидаты пойдут проверять Northgate на emigrate.gov.in. Ставить, когда готов ответ про регистрацию Ждёт картинку от Романа",
+      "note": "",
       "already_published": false,
-      "text": "🔍 How to check ANY agent in 5 minutes (us too)\n\n1️⃣ Search the agent on the Indian government site emigrate.gov.in\n2️⃣ Ask for the employer's full name, then find the company yourself\n3️⃣ Call the company using a number from ITS website\n4️⃣ Ask for a list of all payments in writing\n5️⃣ Ask for a receipt for every payment\n\nAngry answer to a normal question? That is your answer 🚩"
+      "text": "🔍 How to check ANY agent in 5 minutes (us too)\n\n1️⃣ Search the agent on the Indian government site emigrate.gov.in\n2️⃣ Ask for the employer's full name, then find the company yourself\n3️⃣ Call the company using a number from ITS website\n4️⃣ Ask for a list of all payments in writing\n5️⃣ Ask for a receipt for every payment\n\nAngry answer to a normal question? That is your answer 🚩",
+      "ready": true
     },
     {
       "id": "w3_14",
       "title": "Лайфхак: разница во времени",
       "publish_at": "2026-12-30T19:30:00+05:30",
       "kind": "post",
-      "images": [],
+      "images": [
+        "w3_14.jpg"
+      ],
       "vacancy": null,
-      "note": "Ждёт картинку от Романа",
+      "note": "",
       "already_published": false,
-      "text": "🕐 Call home without waking everybody up 😄\n\nWhen it is 20:00 in India 🇮🇳, in winter it is:\n🇩🇪 🇮🇹 🇭🇷 15:30\n🇬🇷 🇧🇬 🇷🇴 16:30\n🇧🇾 🇹🇷 17:30\n\n💡 Best time: your lunch break = evening tea at home ☕️"
+      "text": "🕐 Call home without waking everybody up 😄\n\nWhen it is 20:00 in India 🇮🇳, in winter it is:\n🇩🇪 🇮🇹 🇭🇷 15:30\n🇬🇷 🇧🇬 🇷🇴 16:30\n🇧🇾 🇹🇷 17:30\n\n💡 Best time: your lunch break = evening tea at home ☕️",
+      "ready": true
     },
     {
       "id": "w3_15",
       "title": "Итоги года для кандидата",
       "publish_at": "2026-12-31T10:00:00+05:30",
       "kind": "post",
-      "images": [],
+      "images": [
+        "w3_15.jpg"
+      ],
       "vacancy": null,
-      "note": "Ждёт картинку от Романа",
+      "note": "",
       "already_published": false,
-      "text": "📝 5 small things to do before 2027\n\n1️⃣ Check your passport date\n2️⃣ Update your CV with this year's work\n3️⃣ Scan your certificates\n4️⃣ Save 3 photos of you at work\n5️⃣ Learn 10 new English words\n\nOne hour today. It can save you weeks later ⏳\n\nHow many are done? Write the number 👇"
+      "text": "📝 5 small things to do before 2027\n\n1️⃣ Check your passport date\n2️⃣ Update your CV with this year's work\n3️⃣ Scan your certificates\n4️⃣ Save 3 photos of you at work\n5️⃣ Learn 10 new English words\n\nOne hour today. It can save you weeks later ⏳\n\nHow many are done? Write the number 👇",
+      "ready": true
     },
     {
       "id": "w3_16",
       "title": "С Новым годом",
       "publish_at": "2026-12-31T19:30:00+05:30",
       "kind": "post",
-      "images": [],
+      "images": [
+        "w3_16.jpg"
+      ],
       "vacancy": null,
-      "note": "Ждёт картинку от Романа",
+      "note": "",
       "already_published": false,
-      "text": "🎆 Happy New Year 2027!\n\nWe wish you honest people around you, a job that pays on time, and a flight ticket you are happy to hold ✈️\n\nWrite one word for your 2027 👇\nFamily? House? Travel? Work? ❤️"
+      "text": "🎆 Happy New Year 2027!\n\nWe wish you honest people around you, a job that pays on time, and a flight ticket you are happy to hold ✈️\n\nWrite one word for your 2027 👇\nFamily? House? Travel? Work? ❤️",
+      "ready": true
     },
     {
       "id": "w3_17",
@@ -1286,29 +1328,36 @@
           "📚 Learn a skill or language",
           "💰 Pay off a loan"
         ]
-      }
+      },
+      "ready": true
     },
     {
       "id": "w3_18",
       "title": "Финансы: план первой зарплаты",
       "publish_at": "2027-01-01T19:30:00+05:30",
       "kind": "post",
-      "images": [],
+      "images": [
+        "w3_18.jpg"
+      ],
       "vacancy": null,
-      "note": "Ждёт картинку от Романа",
+      "note": "",
       "already_published": false,
-      "text": "💶 Your FIRST salary abroad: a simple plan\n\n🏠 First - food, rent, transport\n🛟 Then - keep a small reserve, don't send everything home\n👨‍👩‍👧 Then - send money to family\n📱 New phone - month 4, not month 1 😄\n\n💡 Compare the exchange rate AND the fee before each transfer."
+      "text": "💶 Your FIRST salary abroad: a simple plan\n\n🏠 First - food, rent, transport\n🛟 Then - keep a small reserve, don't send everything home\n👨‍👩‍👧 Then - send money to family\n📱 New phone - month 4, not month 1 😄\n\n💡 Compare the exchange rate AND the fee before each transfer.",
+      "ready": true
     },
     {
       "id": "w3_19",
       "title": "Права работника",
       "publish_at": "2027-01-02T10:00:00+05:30",
       "kind": "post",
-      "images": [],
+      "images": [
+        "w3_19.jpg"
+      ],
       "vacancy": null,
-      "note": "Ждёт картинку от Романа",
+      "note": "",
       "already_published": false,
-      "text": "⚖️ Know this before you fly\n\n🛂 Your passport is YOURS. The boss should not keep it\n📄 Keep your own copy of the contract\n🧾 Ask for a payslip each month\n📸 Take photos of your work hours\n📞 Save the number of the Indian embassy in your country\n\n📌 Send this to a friend who already works abroad"
+      "text": "⚖️ Know this before you fly\n\n🛂 Your passport is YOURS. The boss should not keep it\n📄 Keep your own copy of the contract\n🧾 Ask for a payslip each month\n📸 Take photos of your work hours\n📞 Save the number of the Indian embassy in your country\n\n📌 Send this to a friend who already works abroad",
+      "ready": true
     },
     {
       "id": "w3_20",
@@ -1329,62 +1378,78 @@
           "\"No contract, trust me\"",
           "All of them"
         ]
-      }
+      },
+      "ready": true
     },
     {
       "id": "w3_21",
       "title": "Воскресный урок: английский, безопасность",
       "publish_at": "2027-01-03T10:00:00+05:30",
       "kind": "post",
-      "images": [],
+      "images": [
+        "w3_21.jpg"
+      ],
       "vacancy": null,
-      "note": "Ждёт картинку от Романа",
+      "note": "",
       "already_published": false,
-      "text": "🗣 SUNDAY LESSON | English that keeps you safe\n\n⚠️ \"Watch out!\"\n🛑 \"Stop the machine!\"\n🧤 \"I need gloves.\"\n🤕 \"I am hurt.\"\n🔥 \"Where is the exit?\"\n🙋 \"Show me again, please.\"\n\nIt is OK to ask twice. It is not OK to guess near a machine 🙏"
+      "text": "🗣 SUNDAY LESSON | English that keeps you safe\n\n⚠️ \"Watch out!\"\n🛑 \"Stop the machine!\"\n🧤 \"I need gloves.\"\n🤕 \"I am hurt.\"\n🔥 \"Where is the exit?\"\n🙋 \"Show me again, please.\"\n\nIt is OK to ask twice. It is not OK to guess near a machine 🙏",
+      "ready": true
     },
     {
       "id": "w3_22",
       "title": "Инфо: номер 112",
       "publish_at": "2027-01-03T19:30:00+05:30",
       "kind": "post",
-      "images": [],
+      "images": [
+        "w3_22.jpg"
+      ],
       "vacancy": null,
-      "note": "Ждёт картинку от Романа",
+      "note": "",
       "already_published": false,
-      "text": "📞 112 - remember this number\n\nIt is the emergency number in all EU countries 🇪🇺\n🚑 Ambulance 🚓 Police 🚒 Fire\n🆓 Free, from any phone\n\nSay 3 things: where you are, what happened, your name.\n\n📌 Save it in your phone now"
+      "text": "📞 112 - remember this number\n\nIt is the emergency number in all EU countries 🇪🇺\n🚑 Ambulance 🚓 Police 🚒 Fire\n🆓 Free, from any phone\n\nSay 3 things: where you are, what happened, your name.\n\n📌 Save it in your phone now",
+      "ready": true
     },
     {
       "id": "w3_23",
       "title": "Новость: Италия, 12 января",
       "publish_at": "2027-01-04T10:00:00+05:30",
       "kind": "post",
-      "images": [],
+      "images": [
+        "w3_23.jpg"
+      ],
       "vacancy": null,
-      "note": "Ждёт картинку от Романа",
+      "note": "",
       "already_published": false,
-      "text": "📰 NEWS | Italy 🇮🇹: first big day is 12 January\n\nFor 2027 Italy planned 165,850 entries for non-EU workers.\n\n🌾 12 January - seasonal farm work\n🏨 9 February - seasonal tourism\n🏭 16 February - non-seasonal jobs\n\n⚠️ The EMPLOYER applies, not you. And employers had to prepare the forms by 7 December.\n\nSo if someone now says \"pay me, I will add you to the 12 January list\" - be very careful 🚩\n\nSource: Italian Ministry of Labour"
+      "text": "📰 NEWS | Italy 🇮🇹: first big day is 12 January\n\nFor 2027 Italy planned 165,850 entries for non-EU workers.\n\n🌾 12 January - seasonal farm work\n🏨 9 February - seasonal tourism\n🏭 16 February - non-seasonal jobs\n\n⚠️ The EMPLOYER applies, not you. And employers had to prepare the forms by 7 December.\n\nSo if someone now says \"pay me, I will add you to the 12 January list\" - be very careful 🚩\n\nSource: Italian Ministry of Labour",
+      "ready": true
     },
     {
       "id": "w3_24",
       "title": "Юмор: ожидание и реальность зимы",
       "publish_at": "2027-01-04T19:30:00+05:30",
       "kind": "post",
-      "images": [],
+      "images": [
+        "w3_24.jpg"
+      ],
       "vacancy": null,
-      "note": "Ждёт картинку от Романа",
+      "note": "",
       "already_published": false,
-      "text": "🥶 Expectation: snow, photos, romantic Europe\n🥶 Reality: 3 jackets, 2 pairs of socks, and still \"bhai, is this normal?\"\n\n💡 Buy warm shoes first. Then a jacket. Then take photos 📸\n\nHave you ever seen snow? ❄️👇"
+      "text": "🥶 Expectation: snow, photos, romantic Europe\n🥶 Reality: 3 jackets, 2 pairs of socks, and still \"bhai, is this normal?\"\n\n💡 Buy warm shoes first. Then a jacket. Then take photos 📸\n\nHave you ever seen snow? ❄️👇",
+      "ready": true
     },
     {
       "id": "w3_25",
       "title": "Чек-лист CV",
       "publish_at": "2027-01-05T10:00:00+05:30",
       "kind": "post",
-      "images": [],
+      "images": [
+        "w3_25.jpg"
+      ],
       "vacancy": null,
-      "note": "Ждёт картинку от Романа",
+      "note": "",
       "already_published": false,
-      "text": "📄 Your CV in 6 lines. Really, that is enough\n\n1. Name, age, city\n2. Phone / Telegram\n3. Your trade\n4. Where you worked and how many years\n5. What machines or tools you can use\n6. Languages\n\n❌ No 5 pages\n❌ No fake experience - it is easy to see on the first working day 😅"
+      "text": "📄 Your CV in 6 lines. Really, that is enough\n\n1. Name, age, city\n2. Phone / Telegram\n3. Your trade\n4. Where you worked and how many years\n5. What machines or tools you can use\n6. Languages\n\n❌ No 5 pages\n❌ No fake experience - it is easy to see on the first working day 😅",
+      "ready": true
     },
     {
       "id": "w3_26",
@@ -1404,18 +1469,22 @@
           "🧊 I worked in a cold store",
           "✈️ Already lived abroad"
         ]
-      }
+      },
+      "ready": true
     },
     {
       "id": "w3_27",
       "title": "Вопрос-ответ: спроси нас",
       "publish_at": "2027-01-06T10:00:00+05:30",
       "kind": "post",
-      "images": [],
+      "images": [
+        "w3_27.jpg"
+      ],
       "vacancy": null,
-      "note": "Ждёт картинку от Романа",
+      "note": "",
       "already_published": false,
-      "text": "❓ ASK US ANYTHING\n\nVisa, contract, salary, housing, first days at work - write your question in the comments or to our manager 👇\n\nWe will take the most useful ones and answer them here for everybody.\n\nNo stupid questions. Only expensive mistakes 😉"
+      "text": "❓ ASK US ANYTHING\n\nVisa, contract, salary, housing, first days at work - write your question in the comments or to our manager 👇\n\nWe will take the most useful ones and answer them here for everybody.\n\nNo stupid questions. Only expensive mistakes 😉",
+      "ready": true
     },
     {
       "id": "w3_28",
@@ -1436,40 +1505,50 @@
           "🛂 Visa explanations",
           "😂 Jokes"
         ]
-      }
+      },
+      "ready": true
     },
     {
       "id": "w3_29",
       "title": "Сочельник",
       "publish_at": "2026-12-24T17:00:00+05:30",
       "kind": "post",
-      "images": [],
+      "images": [
+        "w3_29.jpg"
+      ],
       "vacancy": null,
-      "note": "Ждёт картинку от Романа",
+      "note": "",
       "already_published": false,
-      "text": "🕯 Christmas Eve\n\nTonight many tables in Europe are full, and many workers eat dinner in front of a phone screen.\n\nIf that is you: call home tonight 📞 Show them your room, your food, the snow outside. They want to see your face, not only a money transfer ❤️\n\nPeaceful evening to everyone 🎄"
+      "text": "🕯 Christmas Eve\n\nTonight many tables in Europe are full, and many workers eat dinner in front of a phone screen.\n\nIf that is you: call home tonight 📞 Show them your room, your food, the snow outside. They want to see your face, not only a money transfer ❤️\n\nPeaceful evening to everyone 🎄",
+      "ready": true
     },
     {
       "id": "w3_30",
       "title": "Православное Рождество",
       "publish_at": "2027-01-07T10:00:00+05:30",
       "kind": "post",
-      "images": [],
+      "images": [
+        "w3_30.jpg"
+      ],
       "vacancy": null,
-      "note": "Ждёт картинку от Романа",
+      "note": "",
       "already_published": false,
-      "text": "⛪️ Today is Orthodox Christmas\n\nIn Belarus 🇧🇾 and Serbia 🇷🇸 people celebrate Christmas on 7 January, not only on 25 December.\n\nWorking there? Say \"S Rozhdestvom!\" to your Belarusian colleagues today. It means \"Merry Christmas\" and people really like it 😊\n\n💡 It is a public holiday, so many shops and offices are closed. Buy food in advance."
+      "text": "⛪️ Today is Orthodox Christmas\n\nIn Belarus 🇧🇾 and Serbia 🇷🇸 people celebrate Christmas on 7 January, not only on 25 December.\n\nWorking there? Say \"S Rozhdestvom!\" to your Belarusian colleagues today. It means \"Merry Christmas\" and people really like it 😊\n\n💡 It is a public holiday, so many shops and offices are closed. Buy food in advance.",
+      "ready": true
     },
     {
       "id": "w3_31",
       "title": "Макар Санкранти / Понгал",
       "publish_at": "2027-01-15T09:00:00+05:30",
       "kind": "post",
-      "images": [],
+      "images": [
+        "w3_31.jpg"
+      ],
       "vacancy": null,
-      "note": "Дату сверить: 14 или 15 января, зависит от штата Ждёт картинку от Романа",
+      "note": "",
       "already_published": false,
-      "text": "🪁 Happy Makar Sankranti! Happy Pongal!\n\nKites, til-gul, sweet pongal and a big family on the roof ☀️\nIf you are far from home this year, we wish you a warm day anyway.\n\nWhat do you call this holiday in your state? 👇"
+      "text": "🪁 Happy Makar Sankranti! Happy Pongal!\n\nKites, til-gul, sweet pongal and a big family on the roof ☀️\nIf you are far from home this year, we wish you a warm day anyway.\n\nWhat do you call this holiday in your state? 👇",
+      "ready": true
     },
     {
       "id": "w4_x1",
@@ -1494,9 +1573,10 @@
         "team_1.jpg"
       ],
       "vacancy": null,
-      "note": "Ждёт ответа Романа: где находится офис",
+      "note": "",
       "already_published": false,
-      "text": "😄 Somebody took a selfie, somebody was not ready\n\nMonday starts tomorrow. How is your Sunday? 👇"
+      "text": "😄 Somebody took a selfie, somebody was not ready\n\nMonday starts tomorrow. How is your Sunday? 👇",
+      "ready": true
     },
     {
       "id": "w4_t3",
@@ -1507,9 +1587,10 @@
         "team_3.jpg"
       ],
       "vacancy": null,
-      "note": "Ждёт ответа Романа: где находится офис",
+      "note": "",
       "already_published": false,
-      "text": "💻 Last working days of the year\n\nTables, calls, documents, tea. And again tables 😅\n\nAre you working this week or already resting? 👇"
+      "text": "💻 Tables, calls, documents, tea. And again tables 😅\n\nAre you working this week or already resting? 👇",
+      "ready": true
     },
     {
       "id": "w4_t2",
@@ -1520,9 +1601,10 @@
         "team_2.jpg"
       ],
       "vacancy": null,
-      "note": "Ждёт ответа Романа: где находится офис",
+      "note": "",
       "already_published": false,
-      "text": "💛 A bit of sun in December\n\nSmall reminder: when you write to us, send everything in one message - name, age, trade, experience. It is faster for you and for us 🙏"
+      "text": "💛 A bit of sun in December\n\nSmall reminder: when you write to us, send everything in one message - name, age, trade, experience. It is faster for you and for us 🙏",
+      "ready": true
     },
     {
       "id": "w4_t4",
@@ -1533,9 +1615,10 @@
         "team_4.jpg"
       ],
       "vacancy": null,
-      "note": "Ждёт ответа Романа: где находится офис",
+      "note": "",
       "already_published": false,
-      "text": "☕️ Coffee first, messages second\n\nIf we did not answer you yet, don't worry. There are many messages before the holidays and we go one by one 📩"
+      "text": "☕️ Coffee first, messages second\n\nWe were slow in December, so now we go through your messages one by one 📩\n\nTea or coffee in the morning? 👇",
+      "ready": true
     },
     {
       "id": "w4_x2",
@@ -1546,9 +1629,10 @@
         "xmas_2.jpg"
       ],
       "vacancy": null,
-      "note": "Ждёт подтверждения",
+      "note": "",
       "already_published": false,
-      "text": "✨ First morning of 2027\n\nNo big promises today. Just rest, eat well and call your family ❤️\n\nHow did you celebrate? 👇"
+      "text": "✨ First morning of 2027\n\nNo big promises today. Just rest, eat well and call your family ❤️\n\nHow did you celebrate? 👇",
+      "ready": true
     },
     {
       "id": "w4_t5",
@@ -1559,9 +1643,10 @@
         "team_5.jpg"
       ],
       "vacancy": null,
-      "note": "Ждёт ответа Романа: где находится офис",
+      "note": "",
       "already_published": false,
-      "text": "💼 Back to work after the holidays\n\nNew year, clean desk, full inbox 📥\n\nWhat is your plan for January? 👇"
+      "text": "💼 Back to work after the holidays\n\nNew year, clean desk, full inbox 📥\n\nWhat is your plan for January? 👇",
+      "ready": true
     },
     {
       "id": "w4_t6",
@@ -1572,9 +1657,10 @@
         "team_6.jpg"
       ],
       "vacancy": null,
-      "note": "Ждёт ответа Романа: где находится офис",
+      "note": "",
       "already_published": false,
-      "text": "🧡 Paper, pen and a long list of things to do\n\nWhat is first on YOUR list this week? 👇"
+      "text": "🧡 Paper, pen and a long list of things to do\n\nWhat is first on YOUR list this week? 👇",
+      "ready": true
     },
     {
       "id": "w4_t7",
@@ -1585,9 +1671,166 @@
         "team_7.jpg"
       ],
       "vacancy": null,
-      "note": "Ждёт ответа Романа: где находится офис",
+      "note": "",
       "already_published": false,
-      "text": "💻 Tomorrow is Orthodox Christmas, so today we finish everything\n\nAnswers may be a bit slower on 7 January. Thank you for waiting 🙏"
+      "text": "💻 Tomorrow is Orthodox Christmas, so today we finish everything\n\nAnswers may be a bit slower on 7 January. Thank you for waiting 🙏",
+      "ready": true
+    },
+    {
+      "id": "w5_sorry",
+      "title": "Извинение за паузу",
+      "publish_at": "2026-12-24T15:15:00+05:30",
+      "kind": "post",
+      "images": [],
+      "video": null,
+      "vacancy": "",
+      "note": "",
+      "ready": true,
+      "text": "🙏 We owe you an apology\n\nFor the last two weeks this channel was silent, and many of you did not get an answer from us. We took a break and did not tell you about it. That was our mistake.\n\nWe are back now:\n📰 news, visa explanations and useful posts every day\n📩 we are reading your messages again, one by one\n\nIf you wrote to us in December and got no reply, please send your message once more 👇\n\nThank you for staying with us ❤️"
+    },
+    {
+      "id": "w5_g01",
+      "title": "Профессия 1/12: Сварщик",
+      "publish_at": "2026-12-25T14:30:00+05:30",
+      "kind": "post",
+      "images": [],
+      "video": null,
+      "vacancy": "",
+      "note": "Черновик, ждёт решения Романа",
+      "ready": false,
+      "text": "🔥 WELDER | Trade guide 1/12\n\n🛠 The work: MIG/MAG, TIG or stick. Employers ask which one you do, not only \"I am a welder\"\n📄 Documents: certificate with your welding process and its expiry date\n📸 Show the employer: a short video of your weld and the finished seam\n\nℹ️ This is a guide, not a vacancy.\n\nIs this your trade? Write how many years 👇"
+    },
+    {
+      "id": "w5_g02",
+      "title": "Профессия 2/12: Каменщик",
+      "publish_at": "2026-12-26T17:00:00+05:30",
+      "kind": "post",
+      "images": [],
+      "video": null,
+      "vacancy": "",
+      "note": "Черновик, ждёт решения Романа",
+      "ready": false,
+      "text": "🧱 BRICKLAYER | Trade guide 2/12\n\n🛠 The work: brick, block, plaster. Often a team is paid by result, so ask how the work is counted\n📄 Documents: reference letter with dates from your last site\n📸 Show the employer: photos of walls you built, taken straight and in daylight\n\nℹ️ This is a guide, not a vacancy.\n\nIs this your trade? Write how many years 👇"
+    },
+    {
+      "id": "w5_g03",
+      "title": "Профессия 3/12: Арматурщик",
+      "publish_at": "2026-12-27T17:00:00+05:30",
+      "kind": "post",
+      "images": [],
+      "video": null,
+      "vacancy": "",
+      "note": "Черновик, ждёт решения Романа",
+      "ready": false,
+      "text": "🏗 STEEL FIXER | Trade guide 3/12\n\n🛠 The work: cutting, bending and tying rebar from a drawing\n📄 Documents: any proof that you can read a simple drawing\n📸 Show the employer: photos of slabs or columns before the concrete\n\nℹ️ This is a guide, not a vacancy.\n\nIs this your trade? Write how many years 👇"
+    },
+    {
+      "id": "w5_g04",
+      "title": "Профессия 4/12: Водитель погрузчика",
+      "publish_at": "2026-12-28T17:00:00+05:30",
+      "kind": "post",
+      "images": [],
+      "video": null,
+      "vacancy": "",
+      "note": "Черновик, ждёт решения Романа",
+      "ready": false,
+      "text": "🚜 FORKLIFT DRIVER | Trade guide 4/12\n\n🛠 The work: loading, stacking, warehouse scanning\n📄 Documents: forklift licence. A licence from India may not be valid abroad, so ask about local training\n📸 Show the employer: the type and weight of forklift you worked with\n\nℹ️ This is a guide, not a vacancy.\n\nIs this your trade? Write how many years 👇"
+    },
+    {
+      "id": "w5_g05",
+      "title": "Профессия 5/12: Упаковщик",
+      "publish_at": "2026-12-29T17:00:00+05:30",
+      "kind": "post",
+      "images": [],
+      "video": null,
+      "vacancy": "",
+      "note": "Черновик, ждёт решения Романа",
+      "ready": false,
+      "text": "📦 PACKER | Trade guide 5/12\n\n🛠 The work: packing, labels, checking quality, standing most of the shift\n📄 Documents: usually no diploma, but be ready for a medical check\n📸 Show the employer: your speed and shift experience, for example nights\n\nℹ️ This is a guide, not a vacancy.\n\nIs this your trade? Write how many years 👇"
+    },
+    {
+      "id": "w5_g06",
+      "title": "Профессия 6/12: Птицефабрика",
+      "publish_at": "2026-12-30T17:00:00+05:30",
+      "kind": "post",
+      "images": [],
+      "video": null,
+      "vacancy": "",
+      "note": "Черновик, ждёт решения Романа",
+      "ready": false,
+      "text": "🐔 POULTRY PLANT WORKER | Trade guide 6/12\n\n🛠 The work: cutting, sorting or packing in a cold room\n📄 Documents: a medical check is common in food jobs\n📸 Show the employer: an honest answer: are you OK with cold, smell and raw meat every day?\n\nℹ️ This is a guide, not a vacancy.\n\nIs this your trade? Write how many years 👇"
+    },
+    {
+      "id": "w5_g07",
+      "title": "Профессия 7/12: Швея",
+      "publish_at": "2026-12-31T14:30:00+05:30",
+      "kind": "post",
+      "images": [],
+      "video": null,
+      "vacancy": "",
+      "note": "Черновик, ждёт решения Романа",
+      "ready": false,
+      "text": "🧵 SEWING MACHINE OPERATOR | Trade guide 7/12\n\n🛠 The work: straight stitch, overlock, one operation many times a day\n📄 Documents: work letter from your last factory\n📸 Show the employer: a video of you sewing plus the names of your machines\n\nℹ️ This is a guide, not a vacancy.\n\nIs this your trade? Write how many years 👇"
+    },
+    {
+      "id": "w5_g08",
+      "title": "Профессия 8/12: Электрик",
+      "publish_at": "2027-01-02T14:30:00+05:30",
+      "kind": "post",
+      "images": [],
+      "video": null,
+      "vacancy": "",
+      "note": "Черновик, ждёт решения Романа",
+      "ready": false,
+      "text": "⚡️ ELECTRICIAN | Trade guide 8/12\n\n🛠 The work: cables, panels, sockets, sometimes industrial machines\n📄 Documents: diploma or ITI certificate. In many countries it must be recognised first\n📸 Show the employer: photos of finished panels, clean and labelled\n\nℹ️ This is a guide, not a vacancy.\n\nIs this your trade? Write how many years 👇"
+    },
+    {
+      "id": "w5_g09",
+      "title": "Профессия 9/12: Повар",
+      "publish_at": "2027-01-03T14:30:00+05:30",
+      "kind": "post",
+      "images": [],
+      "video": null,
+      "vacancy": "",
+      "note": "Черновик, ждёт решения Романа",
+      "ready": false,
+      "text": "👨‍🍳 COOK | Trade guide 9/12\n\n🛠 The work: prep, hot kitchen, long evenings and weekends\n📄 Documents: kitchen experience letter and a food hygiene certificate if you have it\n📸 Show the employer: 5 photos of dishes you really cooked\n\nℹ️ This is a guide, not a vacancy.\n\nIs this your trade? Write how many years 👇"
+    },
+    {
+      "id": "w5_g10",
+      "title": "Профессия 10/12: Теплица",
+      "publish_at": "2027-01-04T17:00:00+05:30",
+      "kind": "post",
+      "images": [],
+      "video": null,
+      "vacancy": "",
+      "note": "Черновик, ждёт решения Романа",
+      "ready": false,
+      "text": "🍅 GREENHOUSE WORKER | Trade guide 10/12\n\n🛠 The work: planting, picking, sorting. It is hot inside even in spring\n📄 Documents: usually no diploma. Ask if the job is seasonal and what the end date is\n📸 Show the employer: your farm experience: which crops and how many months\n\nℹ️ This is a guide, not a vacancy.\n\nIs this your trade? Write how many years 👇"
+    },
+    {
+      "id": "w5_g11",
+      "title": "Профессия 11/12: Мебельная фабрика",
+      "publish_at": "2027-01-05T17:00:00+05:30",
+      "kind": "post",
+      "images": [],
+      "video": null,
+      "vacancy": "",
+      "note": "Черновик, ждёт решения Романа",
+      "ready": false,
+      "text": "🪑 FURNITURE FACTORY WORKER | Trade guide 11/12\n\n🛠 The work: cutting, edge banding, drilling, assembly\n📄 Documents: work letter that names your machines\n📸 Show the employer: photos of furniture you assembled\n\nℹ️ This is a guide, not a vacancy.\n\nIs this your trade? Write how many years 👇"
+    },
+    {
+      "id": "w5_g12",
+      "title": "Профессия 12/12: Клининг",
+      "publish_at": "2027-01-06T17:00:00+05:30",
+      "kind": "post",
+      "images": [],
+      "video": null,
+      "vacancy": "",
+      "note": "Черновик, ждёт решения Романа",
+      "ready": false,
+      "text": "🧹 CLEANER | Trade guide 12/12\n\n🛠 The work: offices, hotels or factories. Hotels often count rooms, so ask how many per shift\n📄 Documents: usually no diploma, a reference helps a lot\n📸 Show the employer: your schedule: early morning, evening or split shift\n\nℹ️ This is a guide, not a vacancy.\n\nIs this your trade? Write how many years 👇"
     }
   ]
 }
