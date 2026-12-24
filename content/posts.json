@@ -1066,7 +1066,7 @@
     {
       "id": "w3_01",
       "title": "Новость: соглашение Индия-ЕС, что оно меняет",
-      "publish_at": "2026-12-24T13:00:00+05:30",
+      "publish_at": "2026-12-26T14:30:00+05:30",
       "kind": "post",
       "images": [],
       "vacancy": null,
@@ -1470,6 +1470,124 @@
       "note": "Дату сверить: 14 или 15 января, зависит от штата Ждёт картинку от Романа",
       "already_published": false,
       "text": "🪁 Happy Makar Sankranti! Happy Pongal!\n\nKites, til-gul, sweet pongal and a big family on the roof ☀️\nIf you are far from home this year, we wish you a warm day anyway.\n\nWhat do you call this holiday in your state? 👇"
+    },
+    {
+      "id": "w4_x1",
+      "title": "Рождество - фото с ёлкой",
+      "publish_at": "2026-12-24T13:30:00+05:30",
+      "kind": "post",
+      "images": [
+        "xmas_1.jpg"
+      ],
+      "vacancy": null,
+      "note": "",
+      "already_published": false,
+      "text": "🎄 The tree is up, the gifts are packed\n\nWarm holiday wishes from our team to you and your family ❤️\n\nWherever you are tonight, at home or far away at work, we hope somebody is waiting for your call 📞\n\nWho will you call first? 👇",
+      "ready": true
+    },
+    {
+      "id": "w4_t1",
+      "title": "Команда - селфи втроём",
+      "publish_at": "2026-12-27T14:30:00+05:30",
+      "kind": "post",
+      "images": [
+        "team_1.jpg"
+      ],
+      "vacancy": null,
+      "note": "Ждёт ответа Романа: где находится офис",
+      "already_published": false,
+      "text": "😄 Somebody took a selfie, somebody was not ready\n\nMonday starts tomorrow. How is your Sunday? 👇"
+    },
+    {
+      "id": "w4_t3",
+      "title": "Команда - вечер",
+      "publish_at": "2026-12-28T14:30:00+05:30",
+      "kind": "post",
+      "images": [
+        "team_3.jpg"
+      ],
+      "vacancy": null,
+      "note": "Ждёт ответа Романа: где находится офис",
+      "already_published": false,
+      "text": "💻 Last working days of the year\n\nTables, calls, documents, tea. And again tables 😅\n\nAre you working this week or already resting? 👇"
+    },
+    {
+      "id": "w4_t2",
+      "title": "Команда - жёлтый свитер",
+      "publish_at": "2026-12-29T14:30:00+05:30",
+      "kind": "post",
+      "images": [
+        "team_2.jpg"
+      ],
+      "vacancy": null,
+      "note": "Ждёт ответа Романа: где находится офис",
+      "already_published": false,
+      "text": "💛 A bit of sun in December\n\nSmall reminder: when you write to us, send everything in one message - name, age, trade, experience. It is faster for you and for us 🙏"
+    },
+    {
+      "id": "w4_t4",
+      "title": "Команда - жемчуг",
+      "publish_at": "2026-12-30T14:30:00+05:30",
+      "kind": "post",
+      "images": [
+        "team_4.jpg"
+      ],
+      "vacancy": null,
+      "note": "Ждёт ответа Романа: где находится офис",
+      "already_published": false,
+      "text": "☕️ Coffee first, messages second\n\nIf we did not answer you yet, don't worry. There are many messages before the holidays and we go one by one 📩"
+    },
+    {
+      "id": "w4_x2",
+      "title": "Новогоднее фото",
+      "publish_at": "2027-01-01T10:00:00+05:30",
+      "kind": "post",
+      "images": [
+        "xmas_2.jpg"
+      ],
+      "vacancy": null,
+      "note": "Ждёт подтверждения",
+      "already_published": false,
+      "text": "✨ First morning of 2027\n\nNo big promises today. Just rest, eat well and call your family ❤️\n\nHow did you celebrate? 👇"
+    },
+    {
+      "id": "w4_t5",
+      "title": "Команда - белый пиджак",
+      "publish_at": "2027-01-04T14:30:00+05:30",
+      "kind": "post",
+      "images": [
+        "team_5.jpg"
+      ],
+      "vacancy": null,
+      "note": "Ждёт ответа Романа: где находится офис",
+      "already_published": false,
+      "text": "💼 Back to work after the holidays\n\nNew year, clean desk, full inbox 📥\n\nWhat is your plan for January? 👇"
+    },
+    {
+      "id": "w4_t6",
+      "title": "Команда - оранжевый свитер",
+      "publish_at": "2027-01-05T14:30:00+05:30",
+      "kind": "post",
+      "images": [
+        "team_6.jpg"
+      ],
+      "vacancy": null,
+      "note": "Ждёт ответа Романа: где находится офис",
+      "already_published": false,
+      "text": "🧡 Paper, pen and a long list of things to do\n\nWhat is first on YOUR list this week? 👇"
+    },
+    {
+      "id": "w4_t7",
+      "title": "Команда - ноутбук",
+      "publish_at": "2027-01-06T14:30:00+05:30",
+      "kind": "post",
+      "images": [
+        "team_7.jpg"
+      ],
+      "vacancy": null,
+      "note": "Ждёт ответа Романа: где находится офис",
+      "already_published": false,
+      "text": "💻 Tomorrow is Orthodox Christmas, so today we finish everything\n\nAnswers may be a bit slower on 7 January. Thank you for waiting 🙏"
     }
   ]
 }
